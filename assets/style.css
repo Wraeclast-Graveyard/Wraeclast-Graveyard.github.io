@@ -1,9 +1,9 @@
 :root {
   --night: #07080c;
   --dusk: #12141c;
-  --stone-hi: #5d5a58;
-  --stone: #3f3d3d;
-  --stone-lo: #262526;
+  --stone-hi: #3c424b;
+  --stone: #2a2f37;
+  --stone-lo: #171a20;
   --bone: #e6dcc3;
   --bone-dim: #a89f8a;
   --gold: #c8a04b;
@@ -101,23 +101,24 @@ main { max-width: 1280px; margin: 0 auto; padding: 10px 20px 60px; }
 .stone { position: relative; cursor: pointer; padding: 54px 22px 20px;
   border-radius: 170px 170px 6px 6px / 110px 110px 6px 6px;
   background:
+    linear-gradient(rgba(8,12,20,.5), rgba(8,12,20,.5)),
     var(--noise),
-    radial-gradient(ellipse at 50% 0%, rgba(255,255,255,.07), transparent 60%),
+    radial-gradient(ellipse at 50% 0%, rgba(190,215,240,.07), transparent 60%),
     linear-gradient(180deg, var(--stone-hi), var(--stone) 38%, var(--stone-lo));
-  box-shadow: inset 0 2px 0 rgba(255,255,255,.08), inset 0 -30px 40px -20px rgba(70,95,50,.45),
-              0 18px 30px -12px #000, 0 0 0 1px #1a1918;
+  box-shadow: inset 0 2px 0 rgba(200,220,240,.07), inset 0 -30px 40px -20px rgba(45,75,70,.5),
+              0 18px 30px -12px #000, 0 0 0 1px #12141a;
   transition: transform .25s, box-shadow .25s; }
 .stone::after { /* the earth mound */
   content: ""; position: absolute; left: -14px; right: -14px; bottom: -14px; height: 22px; border-radius: 50%;
-  background: radial-gradient(ellipse at 50% 30%, #2a2219, #120e0a 70%, transparent 72%); z-index: -1; }
-.stone:hover { transform: translateY(-4px); box-shadow: inset 0 2px 0 rgba(255,255,255,.1), inset 0 -30px 40px -20px rgba(70,95,50,.45),
-  0 26px 40px -14px #000, 0 0 30px rgba(240,160,74,.12), 0 0 0 1px #2a2826; }
+  background: radial-gradient(ellipse at 50% 30%, #1c1f1d, #0b0c0d 70%, transparent 72%); z-index: -1; }
+.stone:hover { transform: translateY(-4px); box-shadow: inset 0 2px 0 rgba(200,220,240,.09), inset 0 -30px 40px -20px rgba(45,75,70,.5),
+  0 26px 40px -14px #000, 0 0 34px rgba(143,183,214,.14), 0 0 0 1px #262b34; }
 .stone .cross { position: absolute; top: 16px; left: 50%; transform: translateX(-50%); color: rgba(0,0,0,.45);
   font-size: 1.3rem; text-shadow: 0 1px 0 rgba(255,255,255,.12); }
-.engraved { font-family: var(--carved); text-align: center; color: #d8cfbb;
+.engraved { font-family: var(--carved); text-align: center; color: #cfd6de;
   text-shadow: 0 -1px 0 rgba(0,0,0,.7), 0 1px 0 rgba(255,255,255,.12); }
 .stone h3 { margin: 0; font-size: 1.32rem; letter-spacing: .06em; }
-.stone .boss { margin: 4px 0 14px; font: 600 .78rem var(--carved); letter-spacing: .2em; text-transform: uppercase; color: #a9a08c; }
+.stone .boss { margin: 4px 0 14px; font: 600 .78rem var(--carved); letter-spacing: .2em; text-transform: uppercase; color: #8d97a3; }
 .window { position: relative; border-radius: 3px; overflow: hidden; background: #000;
   box-shadow: inset 0 0 0 2px rgba(0,0,0,.6), 0 1px 0 rgba(255,255,255,.08); aspect-ratio: 2.37 / 1; }
 .window video, .window img { width: 100%; height: 100%; object-fit: cover; display: block; }
@@ -125,23 +126,23 @@ main { max-width: 1280px; margin: 0 auto; padding: 10px 20px 60px; }
   text-shadow: 0 2px 8px #000; transition: opacity .2s; pointer-events: none; }
 .stone:hover .window .play { opacity: 0; }
 .answer { margin: 14px 0 6px; text-align: center; font: 700 .95rem var(--carved); letter-spacing: .12em; text-transform: uppercase; color: var(--ember); }
-.answer small { color: #b5ab95; font-weight: 500; letter-spacing: .2em; margin-right: 6px; }
-.tell { margin: 6px 2px 10px; color: #d4cab3; font-size: 1rem; text-align: center; }
+.answer small { color: #9aa4ae; font-weight: 500; letter-spacing: .2em; margin-right: 6px; }
+.tell { margin: 6px 2px 10px; color: #c3cad1; font-size: 1rem; text-align: center; }
 .marks { display: flex; flex-wrap: wrap; justify-content: center; gap: 5px; margin-top: 8px; }
-.mark { font-size: .78rem; padding: 2px 8px; border-radius: 10px; background: rgba(0,0,0,.35); color: #c9bfa8; border: 1px solid rgba(0,0,0,.35); }
+.mark { font-size: .78rem; padding: 2px 8px; border-radius: 10px; background: rgba(0,0,0,.4); color: #b9c3cd; border: 1px solid rgba(0,0,0,.4); }
 .mark.dmg-Fire { color: #ffb27a; } .mark.dmg-Cold { color: var(--ice); } .mark.dmg-Lightning { color: #f3e37a; }
 .mark.dmg-Chaos { color: #c79aff; } .mark.dmg-Physical { color: #e6d9c0; }
 .danger { position: absolute; top: 46px; right: 26px; font-size: 1.3rem; filter: drop-shadow(0 2px 2px #000); }
 .danger.instant-burial { animation: pulse 2.2s infinite; }
 @keyframes pulse { 50% { filter: drop-shadow(0 0 8px rgba(200,40,30,.9)); } }
 .epitaph { margin: 14px 0 0; padding-top: 10px; border-top: 1px solid rgba(0,0,0,.35); box-shadow: 0 -1px 0 rgba(255,255,255,.06);
-  font-style: italic; text-align: center; color: #bfb59e; font-size: .98rem; }
+  font-style: italic; text-align: center; color: #a8b2bc; font-size: .98rem; }
 .status { position: absolute; top: 46px; left: 26px; font-size: .9rem; opacity: .85; }
 
 /* boss list */
 .crypts { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 22px; }
 .crypt { text-decoration: none; color: inherit; padding: 22px 24px; border-radius: 4px;
-  background: var(--noise), linear-gradient(160deg, #2c2a29, #1a1918); border: 1px solid #36322c;
+  background: var(--noise), linear-gradient(160deg, #262b32, #15181d); border: 1px solid #2f353e;
   box-shadow: 0 12px 24px -12px #000; transition: .2s; display: block; }
 .crypt:hover { border-color: var(--gold); transform: translateY(-2px); }
 .crypt h3 { margin: 0 0 4px; font: 700 1.15rem var(--carved); letter-spacing: .06em; color: var(--bone); }
