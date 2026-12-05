@@ -169,16 +169,16 @@ main { max-width: 1280px; margin: 0 auto; padding: 10px 20px 60px; }
 /* ---------- vigil (detail modal) ---------- */
 .vigil { position: fixed; inset: 0; z-index: 10; display: grid; place-items: center; padding: 20px; }
 .vigil[hidden] { display: none; }
-.vigil-backdrop { position: absolute; inset: 0; background: rgba(3,3,5,.88); backdrop-filter: blur(3px); }
+.vigil-backdrop { position: absolute; inset: 0; background: rgba(2,2,4,.97); backdrop-filter: blur(4px); }
 .vigil-card { position: relative; width: min(1100px, 100%); max-height: 94vh; overflow: auto;
-  background: var(--noise), linear-gradient(#24221f, #151413); border: 1px solid #3d382f; border-radius: 4px; padding: 26px 28px 24px;
-  box-shadow: 0 30px 80px #000; }
+  background: linear-gradient(rgba(6,6,9,.88), rgba(6,6,9,.88)), var(--noise), linear-gradient(#111216, #08080b); border: 1px solid #23212b; border-radius: 4px; padding: 26px 28px 24px;
+  box-shadow: 0 30px 80px #000, 0 0 40px rgba(155,107,255,.08); }
 .vigil-close { position: absolute; top: 10px; right: 12px; background: none; border: 0; color: var(--bone-dim); font-size: 1.3rem; cursor: pointer; }
 .vigil h3 { margin: 0; font: 700 1.6rem var(--carved); letter-spacing: .06em; }
 .vigil .boss { font: .85rem var(--carved); letter-spacing: .2em; text-transform: uppercase; color: var(--gold); }
 .vigil video { width: 100%; margin: 16px 0 8px; border-radius: 3px; background: #000; }
 .speeds { display: flex; gap: 6px; align-items: center; font-size: .9rem; color: var(--bone-dim); }
-.speeds button { font: .85rem var(--serif); background: #2a2724; color: var(--bone); border: 1px solid #45403a; padding: 3px 10px; border-radius: 3px; cursor: pointer; }
+.speeds button { font: .85rem var(--serif); background: #15151b; color: var(--bone); border: 1px solid #2d2b36; padding: 3px 10px; border-radius: 3px; cursor: pointer; }
 .speeds button.on { background: var(--gold); color: #140f08; border-color: var(--gold); }
 .ledger { display: grid; grid-template-columns: 150px 1fr; gap: 6px 16px; margin: 16px 0 0; }
 .ledger dt { font: 700 .74rem var(--carved); letter-spacing: .16em; text-transform: uppercase; color: #8d846f; padding-top: 4px; }
