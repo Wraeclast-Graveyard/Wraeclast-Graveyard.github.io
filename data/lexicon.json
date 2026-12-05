@@ -1,0 +1,16 @@
+{
+  "answer": ["Dodge roll", "Block", "Move out", "Get close", "Get away", "Kill the adds", "Interrupt / stun", "Face-tank it"],
+  "damage": ["Physical", "Fire", "Cold", "Lightning", "Chaos", "Mixed", "Unknown"],
+  "shape": ["Circle", "Line or beam", "Cone", "Arc or sweep", "Ground pool", "Projectiles", "Whole arena"],
+  "where": ["Under you", "Around the boss", "Chasing you", "Random spots"],
+  "cues": ["Ground effect", "Boss animation", "Glow or flash", "Rumble", "Voice line", "Screen shake", "Sound cue"],
+  "danger": [
+    {"id": "scratch", "label": "Scratch", "icon": "🩹", "note": "Annoying"},
+    {"id": "grave-risk", "label": "Grave risk", "icon": "🪦", "note": "Hurts a lot"},
+    {"id": "instant-burial", "label": "Instant burial", "icon": "☠️", "note": "One-shot. Hardcore killer"}
+  ],
+  "status": [
+    {"id": "verified", "label": "Verified", "icon": "✅"},
+    {"id": "unconfirmed", "label": "Unconfirmed", "icon": "❓"}
+  ]
+}

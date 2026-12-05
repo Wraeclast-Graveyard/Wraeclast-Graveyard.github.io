@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wraeclast Graveyard — Path of Exile 2 boss telegraphs</title>
+<meta name="description" content="Died to a Path of Exile 2 boss? Find the attack by what you saw, watch the tell, and learn the answer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="sky" aria-hidden="true"><div class="moon"></div><div class="fog fog-a"></div><div class="fog fog-b"></div></div>
+
+<header class="gate">
+  <a class="sigil" href="#" aria-label="Wraeclast Graveyard home">
+    <span class="candle" aria-hidden="true"></span>
+    <h1>Wraeclast <em>Graveyard</em></h1>
+  </a>
+  <p class="motto">The Death Recap tells you what killed you.<br>The Graveyard shows you how to see it coming.</p>
+  <nav class="paths">
+    <a href="#" data-route="fresh">Fresh Graves</a>
+    <a href="#graves" data-route="graves">The Graves</a>
+  </nav>
+</header>
+
+<main>
+  <section class="seance" id="seance">
+    <label for="q" class="ask">What put you in the ground?</label>
+    <input id="q" type="search" autocomplete="off" spellcheck="false"
+           placeholder="Boss, attack, or what you saw — “red ring”, “burrow”, “beam”…">
+    <div id="filters" class="filters"></div>
+  </section>
+
+  <section id="view" class="view" aria-live="polite"></section>
+</main>
+
+<div id="vigil" class="vigil" hidden>
+  <div class="vigil-backdrop" data-close></div>
+  <article class="vigil-card" role="dialog" aria-modal="true" aria-labelledby="vigil-title">
+    <button class="vigil-close" data-close aria-label="Close">✕</button>
+    <div id="vigil-body"></div>
+  </article>
+</div>
+
+<footer class="earth">
+  <p>A fan-made companion for Path of Exile 2. Not affiliated with Grinding Gear Games.</p>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

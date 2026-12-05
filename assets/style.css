@@ -1,0 +1,183 @@
+:root {
+  --night: #07080c;
+  --dusk: #12141c;
+  --stone-hi: #5d5a58;
+  --stone: #3f3d3d;
+  --stone-lo: #262526;
+  --bone: #e6dcc3;
+  --bone-dim: #a89f8a;
+  --gold: #c8a04b;
+  --ember: #f0a04a;
+  --blood: #9b2a22;
+  --moss: #5f7444;
+  --ice: #8fb7d6;
+  --serif: "EB Garamond", Garamond, Georgia, "Times New Roman", serif;
+  --carved: "Cinzel", "Trajan Pro", Georgia, serif;
+  --noise: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+
+* { box-sizing: border-box; }
+html { color-scheme: dark; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--night);
+  color: var(--bone);
+  font: 18px/1.5 var(--serif);
+  overflow-x: hidden;
+}
+a { color: var(--gold); }
+
+/* ---------- night sky ---------- */
+.sky { position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(ellipse 120% 70% at 50% 110%, #1d2418 0%, transparent 60%),
+    linear-gradient(#0a0c14 0%, #11141e 55%, #0b0c10 100%);
+}
+.moon { position: absolute; top: 6vh; right: 12vw; width: 110px; height: 110px; border-radius: 50%;
+  background: radial-gradient(circle at 40% 38%, #f4efe0 0%, #d9d2bd 55%, #b8b09a 100%);
+  box-shadow: 0 0 60px 18px rgba(230,220,190,.18), 0 0 220px 80px rgba(160,170,200,.08);
+  opacity: .85;
+}
+.fog { position: absolute; left: -50%; width: 200%; height: 45vh; bottom: -8vh; opacity: .35;
+  background: radial-gradient(ellipse 30% 40% at 25% 60%, rgba(180,190,200,.25), transparent 70%),
+              radial-gradient(ellipse 35% 45% at 70% 55%, rgba(170,180,190,.2), transparent 70%);
+  filter: blur(18px); animation: drift 60s linear infinite; }
+.fog-b { bottom: -16vh; opacity: .25; animation-duration: 95s; animation-direction: reverse; }
+@keyframes drift { from { transform: translateX(0); } to { transform: translateX(25%); } }
+
+/* ---------- header ---------- */
+.gate { text-align: center; padding: 56px 20px 10px; position: relative; }
+.sigil { text-decoration: none; display: inline-flex; flex-direction: column; align-items: center; gap: 10px; }
+h1 { margin: 0; font: 900 clamp(2.2rem, 6vw, 4.2rem)/1 var(--carved); letter-spacing: .06em;
+  color: var(--bone); text-transform: uppercase;
+  text-shadow: 0 2px 0 #000, 0 0 30px rgba(240,160,74,.25); }
+h1 em { font-style: normal; color: var(--gold); display: block; font-size: .62em; letter-spacing: .32em; margin-top: .25em; }
+.candle { width: 10px; height: 26px; border-radius: 50% 50% 45% 45%;
+  background: radial-gradient(ellipse at 50% 70%, #fff6d0 0%, var(--ember) 45%, rgba(240,100,30,0) 75%);
+  box-shadow: 0 0 22px 8px rgba(240,160,74,.45);
+  animation: flicker 2.6s infinite ease-in-out; }
+@keyframes flicker {
+  0%,100% { transform: scale(1) translateY(0); opacity: 1; }
+  30% { transform: scale(.92,1.08) translateY(-1px); opacity: .85; }
+  55% { transform: scale(1.05,.95); opacity: .95; }
+  75% { transform: scale(.96,1.04) translateY(-2px); opacity: .8; }
+}
+.motto { margin: 18px auto 0; max-width: 34em; color: var(--bone-dim); font-style: italic; font-size: 1.1rem; }
+.paths { margin-top: 22px; display: flex; justify-content: center; gap: 8px; }
+.paths a { font: 700 .85rem var(--carved); letter-spacing: .18em; text-transform: uppercase; text-decoration: none;
+  color: var(--bone-dim); padding: 8px 18px; border: 1px solid #3a3630; border-radius: 2px;
+  background: rgba(20,18,16,.6); transition: .2s; }
+.paths a:hover, .paths a.on { color: var(--night); background: var(--gold); border-color: var(--gold); }
+
+main { max-width: 1280px; margin: 0 auto; padding: 10px 20px 60px; }
+
+/* ---------- search ---------- */
+.seance { margin: 28px auto 34px; max-width: 900px; text-align: center; }
+.ask { display: block; font: 700 1.25rem var(--carved); letter-spacing: .08em; margin-bottom: 12px; color: var(--bone); }
+#q { width: 100%; padding: 16px 22px; font: 1.15rem var(--serif); color: var(--bone);
+  background: rgba(14,13,12,.85) var(--noise); border: 1px solid #4a4438; border-radius: 3px;
+  box-shadow: inset 0 2px 10px #000, 0 0 0 0 rgba(200,160,75,0); transition: box-shadow .25s, border-color .25s; }
+#q:focus { outline: none; border-color: var(--gold); box-shadow: inset 0 2px 10px #000, 0 0 24px rgba(200,160,75,.25); }
+#q::placeholder { color: #7d7566; font-style: italic; }
+
+.filters { margin-top: 16px; display: flex; flex-direction: column; gap: 8px; text-align: left; }
+.frow { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.frow > span { font: 700 .72rem var(--carved); letter-spacing: .16em; text-transform: uppercase; color: #8a816e; width: 118px; flex: none; }
+.chip { font: .92rem var(--serif); color: var(--bone-dim); background: rgba(30,28,26,.75); border: 1px solid #3c3830;
+  padding: 3px 11px; border-radius: 14px; cursor: pointer; transition: .15s; }
+.chip:hover { border-color: var(--gold); color: var(--bone); }
+.chip.on { background: var(--gold); color: #140f08; border-color: var(--gold); }
+.clear { margin-left: auto; background: none; border: 0; color: var(--gold); cursor: pointer; font: italic .95rem var(--serif); }
+
+/* ---------- views ---------- */
+.view h2 { font: 700 1.5rem var(--carved); letter-spacing: .1em; text-transform: uppercase; text-align: center; margin: 10px 0 6px; }
+.view .sub { text-align: center; color: var(--bone-dim); font-style: italic; margin: 0 0 26px; }
+.empty { text-align: center; color: var(--bone-dim); font-style: italic; padding: 40px 0; }
+
+.plot { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 34px 28px; align-items: start; }
+
+/* ---------- tombstone ---------- */
+.stone { position: relative; cursor: pointer; padding: 54px 22px 20px;
+  border-radius: 170px 170px 6px 6px / 110px 110px 6px 6px;
+  background:
+    var(--noise),
+    radial-gradient(ellipse at 50% 0%, rgba(255,255,255,.07), transparent 60%),
+    linear-gradient(180deg, var(--stone-hi), var(--stone) 38%, var(--stone-lo));
+  box-shadow: inset 0 2px 0 rgba(255,255,255,.08), inset 0 -30px 40px -20px rgba(70,95,50,.45),
+              0 18px 30px -12px #000, 0 0 0 1px #1a1918;
+  transition: transform .25s, box-shadow .25s; }
+.stone::after { /* the earth mound */
+  content: ""; position: absolute; left: -14px; right: -14px; bottom: -14px; height: 22px; border-radius: 50%;
+  background: radial-gradient(ellipse at 50% 30%, #2a2219, #120e0a 70%, transparent 72%); z-index: -1; }
+.stone:hover { transform: translateY(-4px); box-shadow: inset 0 2px 0 rgba(255,255,255,.1), inset 0 -30px 40px -20px rgba(70,95,50,.45),
+  0 26px 40px -14px #000, 0 0 30px rgba(240,160,74,.12), 0 0 0 1px #2a2826; }
+.stone .cross { position: absolute; top: 16px; left: 50%; transform: translateX(-50%); color: rgba(0,0,0,.45);
+  font-size: 1.3rem; text-shadow: 0 1px 0 rgba(255,255,255,.12); }
+.engraved { font-family: var(--carved); text-align: center; color: #d8cfbb;
+  text-shadow: 0 -1px 0 rgba(0,0,0,.7), 0 1px 0 rgba(255,255,255,.12); }
+.stone h3 { margin: 0; font-size: 1.32rem; letter-spacing: .06em; }
+.stone .boss { margin: 4px 0 14px; font: 600 .78rem var(--carved); letter-spacing: .2em; text-transform: uppercase; color: #a9a08c; }
+.window { position: relative; border-radius: 3px; overflow: hidden; background: #000;
+  box-shadow: inset 0 0 0 2px rgba(0,0,0,.6), 0 1px 0 rgba(255,255,255,.08); aspect-ratio: 2.37 / 1; }
+.window video, .window img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.window .play { position: absolute; inset: 0; display: grid; place-items: center; font-size: 2rem; color: rgba(255,255,255,.8);
+  text-shadow: 0 2px 8px #000; transition: opacity .2s; pointer-events: none; }
+.stone:hover .window .play { opacity: 0; }
+.answer { margin: 14px 0 6px; text-align: center; font: 700 .95rem var(--carved); letter-spacing: .12em; text-transform: uppercase; color: var(--ember); }
+.answer small { color: #b5ab95; font-weight: 500; letter-spacing: .2em; margin-right: 6px; }
+.tell { margin: 6px 2px 10px; color: #d4cab3; font-size: 1rem; text-align: center; }
+.marks { display: flex; flex-wrap: wrap; justify-content: center; gap: 5px; margin-top: 8px; }
+.mark { font-size: .78rem; padding: 2px 8px; border-radius: 10px; background: rgba(0,0,0,.35); color: #c9bfa8; border: 1px solid rgba(0,0,0,.35); }
+.mark.dmg-Fire { color: #ffb27a; } .mark.dmg-Cold { color: var(--ice); } .mark.dmg-Lightning { color: #f3e37a; }
+.mark.dmg-Chaos { color: #c79aff; } .mark.dmg-Physical { color: #e6d9c0; }
+.danger { position: absolute; top: 46px; right: 26px; font-size: 1.3rem; filter: drop-shadow(0 2px 2px #000); }
+.danger.instant-burial { animation: pulse 2.2s infinite; }
+@keyframes pulse { 50% { filter: drop-shadow(0 0 8px rgba(200,40,30,.9)); } }
+.epitaph { margin: 14px 0 0; padding-top: 10px; border-top: 1px solid rgba(0,0,0,.35); box-shadow: 0 -1px 0 rgba(255,255,255,.06);
+  font-style: italic; text-align: center; color: #bfb59e; font-size: .98rem; }
+.status { position: absolute; top: 46px; left: 26px; font-size: .9rem; opacity: .85; }
+
+/* boss list */
+.crypts { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 22px; }
+.crypt { text-decoration: none; color: inherit; padding: 22px 24px; border-radius: 4px;
+  background: var(--noise), linear-gradient(160deg, #2c2a29, #1a1918); border: 1px solid #36322c;
+  box-shadow: 0 12px 24px -12px #000; transition: .2s; display: block; }
+.crypt:hover { border-color: var(--gold); transform: translateY(-2px); }
+.crypt h3 { margin: 0 0 4px; font: 700 1.15rem var(--carved); letter-spacing: .06em; color: var(--bone); }
+.crypt .where { color: var(--gold); font-size: .9rem; letter-spacing: .08em; }
+.crypt p { margin: 8px 0 0; color: var(--bone-dim); font-size: .98rem; }
+.crypt .count { float: right; color: #8b836f; font: .8rem var(--carved); letter-spacing: .14em; }
+.back { display: inline-block; margin-bottom: 8px; font: .85rem var(--carved); letter-spacing: .14em; text-transform: uppercase; text-decoration: none; }
+.arena { max-width: 46em; margin: 0 auto 28px; text-align: center; color: var(--bone-dim); font-style: italic; }
+
+/* ---------- vigil (detail modal) ---------- */
+.vigil { position: fixed; inset: 0; z-index: 10; display: grid; place-items: center; padding: 20px; }
+.vigil[hidden] { display: none; }
+.vigil-backdrop { position: absolute; inset: 0; background: rgba(3,3,5,.88); backdrop-filter: blur(3px); }
+.vigil-card { position: relative; width: min(1100px, 100%); max-height: 94vh; overflow: auto;
+  background: var(--noise), linear-gradient(#24221f, #151413); border: 1px solid #3d382f; border-radius: 4px; padding: 26px 28px 24px;
+  box-shadow: 0 30px 80px #000; }
+.vigil-close { position: absolute; top: 10px; right: 12px; background: none; border: 0; color: var(--bone-dim); font-size: 1.3rem; cursor: pointer; }
+.vigil h3 { margin: 0; font: 700 1.6rem var(--carved); letter-spacing: .06em; }
+.vigil .boss { font: .85rem var(--carved); letter-spacing: .2em; text-transform: uppercase; color: var(--gold); }
+.vigil video { width: 100%; margin: 16px 0 8px; border-radius: 3px; background: #000; }
+.speeds { display: flex; gap: 6px; align-items: center; font-size: .9rem; color: var(--bone-dim); }
+.speeds button { font: .85rem var(--serif); background: #2a2724; color: var(--bone); border: 1px solid #45403a; padding: 3px 10px; border-radius: 3px; cursor: pointer; }
+.speeds button.on { background: var(--gold); color: #140f08; border-color: var(--gold); }
+.ledger { display: grid; grid-template-columns: 150px 1fr; gap: 6px 16px; margin: 16px 0 0; }
+.ledger dt { font: 700 .74rem var(--carved); letter-spacing: .16em; text-transform: uppercase; color: #8d846f; padding-top: 4px; }
+.ledger dd { margin: 0; }
+
+footer.earth { text-align: center; color: #6f6857; font-size: .85rem; padding: 30px 20px 40px;
+  background: linear-gradient(transparent, #0b0906 60%); }
+
+@media (max-width: 600px) {
+  .plot { grid-template-columns: 1fr; }
+  .frow > span { width: 100%; }
+  .ledger { grid-template-columns: 1fr; }
+  .moon { width: 70px; height: 70px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fog, .candle, .danger.instant-burial { animation: none; }
+}

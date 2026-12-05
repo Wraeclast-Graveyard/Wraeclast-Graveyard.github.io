@@ -1,0 +1,4 @@
+tagger/state.json
+tagger/config.json
+*.tmp
+__pycache__/

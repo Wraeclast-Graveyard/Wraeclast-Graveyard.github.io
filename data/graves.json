@@ -1,0 +1,31 @@
+{
+  "bosses": [
+    {
+      "id": "karash-the-dune-dweller",
+      "name": "Karash, The Dune Dweller",
+      "where": "Map boss (Waystone)",
+      "arena": "Open sand pit. Ground pools build up as the fight goes on, so your safe space shrinks."
+    }
+  ],
+  "attacks": [
+    {
+      "id": "karash-burrow-eruption",
+      "boss": "karash-the-dune-dweller",
+      "name": "Burrow Eruption",
+      "aka": ["burrow", "sand eruption", "pops out of the ground"],
+      "tell": "He tunnels under the sand. A patch of ground near you starts churning and spitting dirt, then he bursts straight up out of it.",
+      "cues": ["Ground effect", "Rumble"],
+      "shape": "Circle",
+      "where": "Under you",
+      "warning": "~2 seconds",
+      "answer": ["Dodge roll", "Move out"],
+      "damage": "Unknown",
+      "danger": "grave-risk",
+      "epitaph": "Here lies an Exile who stood on the churning sand.",
+      "clip": "clips/karash-burrow-eruption.webm",
+      "poster": "clips/karash-burrow-eruption.jpg",
+      "status": "unconfirmed",
+      "added": "2026-12-05"
+    }
+  ]
+}
