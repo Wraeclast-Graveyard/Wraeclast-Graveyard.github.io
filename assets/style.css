@@ -97,34 +97,48 @@ main { max-width: 1280px; margin: 0 auto; padding: 10px 20px 60px; }
 
 .plot { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 34px 28px; align-items: start; }
 
-/* ---------- tombstone ---------- */
-.stone { position: relative; cursor: pointer; padding: 54px 22px 20px;
-  border-radius: 170px 170px 6px 6px / 110px 110px 6px 6px;
+/* ---------- tombstone (gothic headstone) ---------- */
+.stone { position: relative; cursor: pointer; display: flex; flex-direction: column;
+  filter: drop-shadow(0 22px 22px rgba(0,0,0,.75)); transition: transform .25s, filter .25s; }
+.stone:hover { transform: translateY(-4px); filter: drop-shadow(0 26px 26px rgba(0,0,0,.8)) drop-shadow(0 0 16px rgba(155,107,255,.18)); }
+.crown { position: relative; height: 216px; margin: 0 0 -1px; }
+.crown-svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.skull { position: absolute; left: 50%; top: 10px; width: 80px; height: 80px; transform: translateX(-50%);
+  filter: drop-shadow(0 3px 3px rgba(0,0,0,.8)); transition: filter .3s; }
+.stone:hover .skull { filter: drop-shadow(0 3px 3px rgba(0,0,0,.8)) drop-shadow(0 0 7px rgba(155,107,255,.75)); }
+.crown h3 { position: absolute; left: 12%; right: 12%; bottom: 6px; margin: 0; font-size: 1.28rem; letter-spacing: .06em; line-height: 1.15; }
+.slab { position: relative; padding: 0 6.5%;
+  background: linear-gradient(90deg, #0b0a0e, #1a1820 1.5%, #121016 4%, #121016 96%, #1a1820 98.5%, #0b0a0e); }
+.slab::before, .slab::after { content: ""; position: absolute; top: 0; bottom: 0; width: 16px; background-repeat: repeat-y; }
+.slab::before { left: -15px; background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='70'><path d='M16,22 Q6,24 1,12 Q9,28 16,34 Z' fill='%232f3039' stroke='%230a0a0c' stroke-width='.8'/></svg>"); }
+.slab::after { right: -15px; background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='70'><path d='M0,22 Q10,24 15,12 Q7,28 0,34 Z' fill='%232f3039' stroke='%230a0a0c' stroke-width='.8'/></svg>"); }
+.plate { position: relative; padding: 4px 16px 18px;
   background:
-    linear-gradient(rgba(8,12,20,.5), rgba(8,12,20,.5)),
+    linear-gradient(rgba(14,15,20,.82), rgba(14,15,20,.82)),
     var(--noise),
-    radial-gradient(ellipse at 50% 0%, rgba(190,215,240,.07), transparent 60%),
-    linear-gradient(180deg, var(--stone-hi), var(--stone) 38%, var(--stone-lo));
-  box-shadow: inset 0 2px 0 rgba(200,220,240,.07), inset 0 -30px 40px -20px rgba(45,75,70,.5),
-              0 18px 30px -12px #000, 0 0 0 1px #12141a;
-  transition: transform .25s, box-shadow .25s; }
-.stone::after { /* the earth mound */
-  content: ""; position: absolute; left: -14px; right: -14px; bottom: -14px; height: 22px; border-radius: 50%;
-  background: radial-gradient(ellipse at 50% 30%, #1c1f1d, #0b0c0d 70%, transparent 72%); z-index: -1; }
-.stone:hover { transform: translateY(-4px); box-shadow: inset 0 2px 0 rgba(200,220,240,.09), inset 0 -30px 40px -20px rgba(45,75,70,.5),
-  0 26px 40px -14px #000, 0 0 34px rgba(143,183,214,.14), 0 0 0 1px #262b34; }
-.stone .cross { position: absolute; top: 16px; left: 50%; transform: translateX(-50%); color: rgba(0,0,0,.45);
-  font-size: 1.3rem; text-shadow: 0 1px 0 rgba(255,255,255,.12); }
-.engraved { font-family: var(--carved); text-align: center; color: #cfd6de;
-  text-shadow: 0 -1px 0 rgba(0,0,0,.7), 0 1px 0 rgba(255,255,255,.12); }
-.stone h3 { margin: 0; font-size: 1.32rem; letter-spacing: .06em; }
-.stone .boss { margin: 4px 0 14px; font: 600 .78rem var(--carved); letter-spacing: .2em; text-transform: uppercase; color: #8d97a3; }
+    linear-gradient(#131419, #111216);
+  box-shadow: inset 2px 0 0 #0b0b0d, inset -2px 0 0 #0b0b0d, inset 3px 0 0 rgba(210,210,230,.08), inset -3px 0 0 rgba(210,210,230,.08); }
+.plate::before { content: ""; position: absolute; inset: 0 12px 10px; border: 1px solid rgba(150,140,175,.2); border-top: 0; pointer-events: none; }
+.plinth { position: relative; height: 38px; margin: 0 -3%;
+  background: linear-gradient(#34353c, #1d1e23 18%, #16171b 70%, #0e0f12);
+  border-top: 1px solid rgba(220,220,235,.16); border-radius: 2px;
+  box-shadow: inset 0 -6px 10px rgba(0,0,0,.6), inset 0 0 0 1px #0a0a0c; }
+.plinth::before { content: ""; position: absolute; left: 4%; right: 4%; top: 7px; height: 1px; background: rgba(150,140,175,.18); }
+.gem { position: absolute; left: 50%; top: 50%; width: 12px; height: 12px; transform: translate(-50%,-50%) rotate(45deg);
+  background: radial-gradient(circle at 35% 35%, #e6d6ff, #9b6bff 45%, #3c1f78);
+  box-shadow: 0 0 10px 2px rgba(155,107,255,.55), 0 0 0 2px #0c0c0f; transition: box-shadow .3s; }
+.stone:hover .gem { box-shadow: 0 0 16px 4px rgba(155,107,255,.8), 0 0 0 2px #0c0c0f; }
+.engraved { font-family: var(--carved); text-align: center; color: #cfd3dc;
+  text-shadow: 0 -1px 0 rgba(0,0,0,.85), 0 1px 0 rgba(255,255,255,.1); }
+.stone .boss { margin: 0 0 12px; padding: 0 24px; font: 600 .76rem var(--carved); letter-spacing: .2em; text-transform: uppercase; color: #8e8aa3; }
 .window { position: relative; border-radius: 3px; overflow: hidden; background: #000;
   box-shadow: inset 0 0 0 2px rgba(0,0,0,.6), 0 1px 0 rgba(255,255,255,.08); aspect-ratio: 2.37 / 1; }
 .window video, .window img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
 .window .play { position: absolute; inset: 0; display: grid; place-items: center; font-size: 2rem; color: rgba(255,255,255,.8);
   text-shadow: 0 2px 8px #000; transition: opacity .2s; pointer-events: none; }
-.stone:hover .window .play { opacity: 0; }
+.stone:hover 
+.window .play { opacity: 0; }
 .answer { margin: 14px 0 6px; text-align: center; font: 700 .95rem var(--carved); letter-spacing: .12em; text-transform: uppercase; color: var(--ember); }
 .answer small { color: #9aa4ae; font-weight: 500; letter-spacing: .2em; margin-right: 6px; }
 .tell { margin: 6px 2px 10px; color: #c3cad1; font-size: 1rem; text-align: center; }
@@ -132,12 +146,12 @@ main { max-width: 1280px; margin: 0 auto; padding: 10px 20px 60px; }
 .mark { font-size: .78rem; padding: 2px 8px; border-radius: 10px; background: rgba(0,0,0,.4); color: #b9c3cd; border: 1px solid rgba(0,0,0,.4); }
 .mark.dmg-Fire { color: #ffb27a; } .mark.dmg-Cold { color: var(--ice); } .mark.dmg-Lightning { color: #f3e37a; }
 .mark.dmg-Chaos { color: #c79aff; } .mark.dmg-Physical { color: #e6d9c0; }
-.danger { position: absolute; top: 46px; right: 26px; font-size: 1.3rem; filter: drop-shadow(0 2px 2px #000); }
+.danger { position: absolute; top: 2px; right: 18px; font-size: 1.3rem; filter: drop-shadow(0 2px 2px #000); }
 .danger.instant-burial { animation: pulse 2.2s infinite; }
 @keyframes pulse { 50% { filter: drop-shadow(0 0 8px rgba(200,40,30,.9)); } }
 .epitaph { margin: 14px 0 0; padding-top: 10px; border-top: 1px solid rgba(0,0,0,.35); box-shadow: 0 -1px 0 rgba(255,255,255,.06);
   font-style: italic; text-align: center; color: #a8b2bc; font-size: .98rem; }
-.status { position: absolute; top: 46px; left: 26px; font-size: .9rem; opacity: .85; }
+.status { position: absolute; top: 2px; left: 18px; font-size: .9rem; opacity: .85; }
 
 /* boss list */
 .crypts { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 22px; }

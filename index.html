@@ -11,6 +11,56 @@
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="g-frame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a3b42"/><stop offset=".5" stop-color="#25262c"/><stop offset="1" stop-color="#18191d"/>
+    </linearGradient>
+    <linearGradient id="g-plate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#131419"/><stop offset="1" stop-color="#111216"/>
+    </linearGradient>
+    <radialGradient id="g-bone" cx=".45" cy=".35" r=".75">
+      <stop offset="0" stop-color="#b9b6ae"/><stop offset=".55" stop-color="#77746e"/><stop offset="1" stop-color="#3a3936"/>
+    </radialGradient>
+    <filter id="f-rough" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4" result="n"/>
+      <feColorMatrix in="n" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.4 .95" result="speck"/>
+      <feComposite in="speck" in2="SourceGraphic" operator="in" result="s2"/>
+      <feBlend in="SourceGraphic" in2="s2" mode="multiply"/>
+    </filter>
+    <filter id="f-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="c-band"><path clip-rule="evenodd" d="M0,180 L0,112 C0,46 160,44 200,6 C240,44 400,46 400,112 L400,180 Z M26,180 L26,118 C26,70 166,70 200,36 C234,70 374,70 374,118 L374,180 Z"/></clipPath>
+    <symbol id="crown" viewBox="0 -30 400 210" preserveAspectRatio="none">
+      <g filter="url(#f-rough)">
+        <path d="M2.6,96.7 Q-4.5,82.4 -11.1,72.1 Q-2.0,87.7 10.3,85.0 Z M29.4,70.4 Q29.9,53.8 28.8,41.0 Q29.6,59.9 41.9,64.0 Z M72.9,52.2 Q76.1,35.2 77.1,21.8 Q74.8,41.4 86.3,48.1 Z M121.9,38.1 Q125.6,21.8 127.1,8.9 Q124.1,27.7 135.3,34.3 Z M161.8,26.1 Q164.3,10.2 164.9,-2.3 Q163.3,16.0 174.9,21.1 Z M397.4,96.7 Q404.5,82.4 411.1,72.1 Q402.0,87.7 389.7,85.0 Z M370.6,70.4 Q370.1,53.8 371.2,41.0 Q370.4,59.9 358.1,64.0 Z M327.1,52.2 Q323.9,35.2 322.9,21.8 Q325.2,41.4 313.7,48.1 Z M278.1,38.1 Q274.4,21.8 272.9,8.9 Q275.9,27.7 264.7,34.3 Z M238.2,26.1 Q235.7,10.2 235.1,-2.3 Q236.7,16.0 225.1,21.1 Z M0.0,131.0 Q-10.0,134.0 -22.0,122.0 Q-8.0,139.0 0.0,144.0 Z M0.0,159.0 Q-10.0,162.0 -22.0,150.0 Q-8.0,167.0 0.0,172.0 Z M400.0,131.0 Q410.0,134.0 422.0,122.0 Q408.0,139.0 400.0,144.0 Z M400.0,159.0 Q410.0,162.0 422.0,150.0 Q408.0,167.0 400.0,172.0 Z M193,10 Q197,-8 200,-29 Q203,-8 207,10 Z" fill="url(#g-frame)" stroke="#0a0a0c" stroke-width="1"/>
+        <path d="M0,180 L0,112 C0,46 160,44 200,6 C240,44 400,46 400,112 L400,180 Z" fill="url(#g-frame)" stroke="#0a0a0c" stroke-width="1.5"/>
+      </g>
+      <g clip-path="url(#c-band)" class="veins">
+        <rect x="0" y="0" width="400" height="180" fill="#121016"/>
+        <path d="M55.0,72.6 L61.1,72.6 L64.6,69.2 L66.5,65.3 L68.6,61.0 L66.6,53.6 M110.3,55.3 L110.9,60.4 L114.3,63.9 L115.1,70.1 L114.3,76.2 L117.4,79.5 L119.7,84.3 M112.3,54.8 L109.2,60.1 L110.2,66.0 L113.2,71.5 L119.2,71.9 L126.7,70.5 L129.8,74.8 L131.1,80.1 M60.2,70.5 L57.7,74.7 L54.1,78.3 L50.4,83.7 L47.1,90.4 L45.9,95.7 L43.6,100.2 L44.0,105.8 L39.5,108.9 M70.9,66.7 L65.1,70.0 L61.7,75.8 L57.1,75.2 L52.7,77.9 L47.8,78.9 L42.9,81.6 M187.1,30.1 L190.9,24.5 L194.6,17.7 L199.6,14.3 L203.4,10.0 L203.4,4.2 L198.6,1.3 L194.6,-4.6 L192.7,-9.0 L188.3,-14.8 M283.8,53.8 L277.3,50.4 L273.6,48.0 L268.7,46.4 L265.1,50.3 L261.0,53.0 M384.6,103.2 L380.5,100.1 L373.4,100.8 L368.8,98.5 L365.7,91.7 L367.7,85.0 M362.3,80.9 L355.8,76.8 L351.7,73.4 L344.7,71.9 L336.8,72.4 L333.6,76.9 L329.5,82.4 L333.5,86.9 M274.5,51.3 L281.5,50.3 L286.2,49.0 L292.3,44.8 L296.2,39.3 L300.7,38.1 M373.1,88.4 L379.1,86.4 L382.9,89.9 L389.4,87.0 L391.2,82.6 L395.8,80.7 L397.2,75.0 M247.8,43.8 L246.4,51.1 L246.6,57.4 L242.2,62.4 L237.6,66.3 L238.6,70.9 L245.5,72.3 L252.2,73.7 L258.3,72.8 L262.2,75.7" fill="none" stroke="#9b6bff" stroke-width="1.1" stroke-linecap="round" filter="url(#f-glow)"/>
+      </g>
+      <path d="M0,180 L0,112 C0,46 160,44 200,6 C240,44 400,46 400,112 L400,180 Z" fill="none" stroke="rgba(220,220,235,.18)" stroke-width="1" transform="translate(0,1.2)"/>
+      <path d="M26,180 L26,118 C26,70 166,70 200,36 C234,70 374,70 374,118 L374,180 Z" fill="url(#g-plate)" stroke="#0b0b0d" stroke-width="2"/>
+      <path d="M26,180 L26,118 C26,70 166,70 200,36 C234,70 374,70 374,118 L374,180 Z" fill="none" stroke="rgba(210,210,230,.12)" stroke-width="1" transform="translate(0,1.5)"/>
+      <path d="M40,180 L40,124 C40,88 172,90 200,58 C228,90 360,88 360,124 L360,180" fill="none" stroke="rgba(150,140,175,.22)" stroke-width="1"/>
+    </symbol>
+    <symbol id="skull" viewBox="0 0 100 100">
+      <g filter="url(#f-rough)">
+        <path d="M22,40 C10,30 6,14 12,4 C14,18 22,26 32,30 Z M78,40 C90,30 94,14 88,4 C86,18 78,26 68,30 Z" fill="url(#g-bone)" stroke="#111" stroke-width="1"/>
+        <path d="M50,14 C30,14 20,28 20,46 C20,58 26,64 30,68 L32,80 C34,86 40,90 50,90 C60,90 66,86 68,80 L70,68 C74,64 80,58 80,46 C80,28 70,14 50,14 Z" fill="url(#g-bone)" stroke="#111" stroke-width="1.2"/>
+        <path d="M30,48 C30,40 38,38 44,42 C46,50 42,58 34,58 C31,56 30,52 30,48 Z M70,48 C70,40 62,38 56,42 C54,50 58,58 66,58 C69,56 70,52 70,48 Z" fill="#0a0a0c"/>
+        <path d="M50,58 L45,69 L55,69 Z" fill="#0d0d0f"/>
+        <path d="M36,76 L64,76 M40,74 L40,84 M45,75 L45,86 M50,75 L50,87 M55,75 L55,86 M60,74 L60,84" stroke="#141416" stroke-width="1.6" fill="none"/>
+        <path d="M50,14 L50,30" stroke="rgba(0,0,0,.35)" stroke-width="1"/>
+      </g>
+      <circle class="eye" cx="37" cy="50" r="2.3" fill="#b28cff" filter="url(#f-glow)"/>
+      <circle class="eye" cx="63" cy="50" r="2.3" fill="#b28cff" filter="url(#f-glow)"/>
+    </symbol>
+  </defs>
+</svg>
 <div class="sky" aria-hidden="true"><div class="moon"></div><div class="fog fog-a"></div><div class="fog fog-b"></div></div>
 
 <header class="gate">

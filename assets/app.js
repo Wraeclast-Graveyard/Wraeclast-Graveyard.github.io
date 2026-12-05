@@ -67,19 +67,25 @@
     const marks = [a.shape, a.where, ...(a.cues || [])].filter(Boolean).map(m => `<span class="mark">${esc(m)}</span>`).join("")
       + (a.damage ? `<span class="mark dmg-${esc(a.damage)}">${esc(a.damage)}</span>` : "");
     return `<article class="stone" data-id="${esc(a.id)}" tabindex="0">
-      <span class="cross" aria-hidden="true">✝</span>
-      <span class="status" title="${esc(s.label)}">${s.icon}</span>
-      <span class="danger ${esc(a.danger)}" title="${esc(d.label)}: ${esc(d.note || "")}">${d.icon}</span>
-      <h3 class="engraved">${esc(a.name)}</h3>
-      <div class="boss engraved">${esc(bossOf(a.boss).name)}</div>
-      <div class="window">
-        <video muted loop playsinline preload="none" poster="${esc(a.poster || "")}" src="${esc(a.clip)}"></video>
-        <div class="play">▶</div>
+      <div class="crown">
+        <svg class="crown-svg" aria-hidden="true"><use href="#crown" width="100%" height="100%"/></svg>
+        <svg class="skull" viewBox="0 0 100 100" aria-hidden="true"><use href="#skull"/></svg>
+        <h3 class="engraved">${esc(a.name)}</h3>
       </div>
-      <div class="answer"><small>Answer</small>${esc((a.answer || []).join(" / "))}</div>
-      <p class="tell">${esc(a.tell)}</p>
-      <div class="marks">${marks}</div>
-      ${a.epitaph ? `<p class="epitaph">${esc(a.epitaph)}</p>` : ""}
+      <div class="slab"><div class="plate">
+        <div class="boss engraved">${esc(bossOf(a.boss).name)}</div>
+        <span class="status" title="${esc(s.label)}">${s.icon}</span>
+        <span class="danger ${esc(a.danger)}" title="${esc(d.label)}: ${esc(d.note || "")}">${d.icon}</span>
+        <div class="window">
+          <video muted loop playsinline preload="none" poster="${esc(a.poster || "")}" src="${esc(a.clip)}"></video>
+          <div class="play">▶</div>
+        </div>
+        <div class="answer"><small>Answer</small>${esc((a.answer || []).join(" / "))}</div>
+        <p class="tell">${esc(a.tell)}</p>
+        <div class="marks">${marks}</div>
+        ${a.epitaph ? `<p class="epitaph">${esc(a.epitaph)}</p>` : ""}
+      </div></div>
+      <div class="plinth"><span class="gem"></span></div>
     </article>`;
   }
 
