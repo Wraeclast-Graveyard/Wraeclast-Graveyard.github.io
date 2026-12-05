@@ -78,8 +78,10 @@
 <main>
   <section class="seance" id="seance">
     <label for="q" class="ask">What put you in the ground?</label>
-    <input id="q" type="search" autocomplete="off" spellcheck="false"
-           placeholder="Boss, attack, or what you saw — “red ring”, “burrow”, “beam”…">
+    <div class="seek mist">
+      <input id="q" type="search" autocomplete="off" spellcheck="false"
+             placeholder="Boss, attack, or what you saw — “red ring”, “burrow”, “beam”…">
+    </div>
     <div id="filters" class="filters"></div>
   </section>
 
@@ -88,7 +90,7 @@
 
 <div id="vigil" class="vigil" hidden>
   <div class="vigil-backdrop" data-close></div>
-  <article class="vigil-card" role="dialog" aria-modal="true" aria-labelledby="vigil-title">
+  <article class="vigil-card mist" role="dialog" aria-modal="true" aria-labelledby="vigil-title">
     <button class="vigil-close" data-close aria-label="Close">✕</button>
     <div id="vigil-body"></div>
   </article>
