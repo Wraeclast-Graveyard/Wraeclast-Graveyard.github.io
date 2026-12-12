@@ -27,7 +27,7 @@
     {
       "id": "draven-the-eternal-praetor",
       "name": "Draven, the Eternal Praetor",
-      "where": "Campaign (zone to confirm)",
+      "where": "Act 1 · Mausoleum of the Praetor",
       "arena": "A stone hall. A green spectral ghost fights alongside him and sends blades across the room."
     },
     {
@@ -148,7 +148,7 @@
       "id": "devourer-body-slam",
       "boss": "the-devourer",
       "name": "Rearing Body Slam",
-      "tell": "It surfaces right next to you and rears up high with its glowing belly showing, then crashes down and leaves a ring of acid around itself.",
+      "tell": "It rears straight up with its glowing yellow-green belly facing you, then crashes down and sends a ring of acid rushing out around itself.",
       "shape": "Circle",
       "where": "Around the boss",
       "warning": "~1.5 seconds",
@@ -444,6 +444,201 @@
       "danger": "grave-risk",
       "clip": "clips/periodic-lightning-explosions.webm",
       "poster": "clips/periodic-lightning-explosions.jpg"
+    },
+    {
+      "aka": [
+        "green puddle",
+        "acid pool",
+        "yellow ground"
+      ],
+      "cues": [
+        "Ground effect"
+      ],
+      "damage": "Unknown",
+      "status": "unconfirmed",
+      "added": "2026-12-12",
+      "epitaph": "",
+      "id": "devourer-acid-puddle",
+      "boss": "the-devourer",
+      "name": "Acid Puddle",
+      "tell": "After an Acid Spray, a yellow-green puddle of acid stays on the floor where the spray landed. Its edge is easy to miss in the dark.",
+      "shape": "Ground pool",
+      "where": "Random spots",
+      "warning": "It stays after the spray",
+      "answer": [
+        "Move out"
+      ],
+      "danger": "scratch",
+      "clip": "clips/devourer-acid-puddle.webm",
+      "poster": "clips/devourer-acid-puddle.jpg"
+    },
+    {
+      "aka": [
+        "red shards",
+        "rust spikes",
+        "red streaks"
+      ],
+      "cues": [
+        "Boss animation",
+        "Glow or flash"
+      ],
+      "damage": "Unknown",
+      "status": "unconfirmed",
+      "added": "2026-12-12",
+      "epitaph": "",
+      "id": "rust-king-shard-scatter",
+      "boss": "the-rust-king",
+      "name": "Shard Scatter",
+      "tell": "It hops back, then jagged red rust shards shoot outward across the ground in every direction.",
+      "shape": "Projectiles",
+      "where": "Around the boss",
+      "warning": "~1 second",
+      "answer": [
+        "Dodge roll",
+        "Get away"
+      ],
+      "danger": "grave-risk",
+      "clip": "clips/rust-king-shard-scatter.webm",
+      "poster": "clips/rust-king-shard-scatter.jpg"
+    },
+    {
+      "aka": [
+        "arm swing",
+        "big swipe",
+        "cleave"
+      ],
+      "cues": [
+        "Boss animation"
+      ],
+      "damage": "Unknown",
+      "status": "unconfirmed",
+      "added": "2026-12-12",
+      "epitaph": "",
+      "id": "rust-king-rusted-sweep",
+      "boss": "the-rust-king",
+      "name": "Rusted Sweep",
+      "tell": "It winds up and swings its huge rusted arm in a wide sweep in front of it.",
+      "shape": "Arc or sweep",
+      "where": "Around the boss",
+      "warning": "Under 1 second",
+      "answer": [
+        "Get away",
+        "Dodge roll"
+      ],
+      "danger": "grave-risk",
+      "clip": "clips/rust-king-rusted-sweep.webm",
+      "poster": "clips/rust-king-rusted-sweep.jpg"
+    },
+    {
+      "aka": [
+        "green wave",
+        "ring wave",
+        "spear slam",
+        "green ring expands"
+      ],
+      "cues": [
+        "Boss animation",
+        "Glow or flash"
+      ],
+      "damage": "Unknown",
+      "status": "unconfirmed",
+      "added": "2026-12-12",
+      "epitaph": "Here lies an Exile who tried to outrun a ring.",
+      "id": "draven-spear-shockwave",
+      "boss": "draven-the-eternal-praetor",
+      "name": "Spear Shockwave",
+      "tell": "Draven drives his crimson spear straight down into the floor, and a huge green spectral ring rushes outward across the whole room.",
+      "shape": "Whole arena",
+      "where": "Around the boss",
+      "warning": "~1 second",
+      "answer": [
+        "Dodge roll"
+      ],
+      "danger": "grave-risk",
+      "clip": "clips/draven-spear-shockwave.webm",
+      "poster": "clips/draven-spear-shockwave.jpg"
+    },
+    {
+      "aka": [
+        "red dash",
+        "blood trail",
+        "charge"
+      ],
+      "cues": [
+        "Boss animation",
+        "Glow or flash"
+      ],
+      "damage": "Unknown",
+      "status": "unconfirmed",
+      "added": "2026-12-12",
+      "epitaph": "",
+      "id": "draven-crimson-dash",
+      "boss": "draven-the-eternal-praetor",
+      "name": "Crimson Dash",
+      "tell": "He lunges forward and leaves a streak of blood and red light along the floor behind him.",
+      "shape": "Line or beam",
+      "where": "Chasing you",
+      "warning": "Under 1 second",
+      "answer": [
+        "Dodge roll"
+      ],
+      "danger": "grave-risk",
+      "clip": "clips/draven-crimson-dash.webm",
+      "poster": "clips/draven-crimson-dash.jpg"
+    },
+    {
+      "aka": [
+        "flying swords",
+        "green blades everywhere",
+        "ghost swords"
+      ],
+      "cues": [
+        "Glow or flash"
+      ],
+      "damage": "Unknown",
+      "status": "unconfirmed",
+      "added": "2026-12-12",
+      "epitaph": "",
+      "id": "draven-blade-storm",
+      "boss": "draven-the-eternal-praetor",
+      "name": "Spectral Blade Storm",
+      "tell": "Glowing green spectral blades start streaking across the room from off-screen, one volley after another, while Draven keeps fighting you.",
+      "shape": "Projectiles",
+      "where": "Random spots",
+      "warning": "Each blade is visible on the way in",
+      "answer": [
+        "Move out"
+      ],
+      "danger": "scratch",
+      "clip": "clips/draven-blade-storm.webm",
+      "poster": "clips/draven-blade-storm.jpg"
+    },
+    {
+      "aka": [
+        "jump",
+        "leap",
+        "pounce"
+      ],
+      "cues": [
+        "Boss animation"
+      ],
+      "damage": "Unknown",
+      "status": "unconfirmed",
+      "added": "2026-12-12",
+      "epitaph": "",
+      "id": "lachlann-leaping-strike",
+      "boss": "lachlann-of-endless-lament",
+      "name": "Leaping Strike",
+      "tell": "Lachlann crouches, then leaps high across the graveyard and comes down right on top of you.",
+      "shape": "Circle",
+      "where": "Chasing you",
+      "warning": "~1 second in the air",
+      "answer": [
+        "Dodge roll"
+      ],
+      "danger": "grave-risk",
+      "clip": "clips/lachlann-leaping-strike.webm",
+      "poster": "clips/lachlann-leaping-strike.jpg"
     }
   ]
 }
