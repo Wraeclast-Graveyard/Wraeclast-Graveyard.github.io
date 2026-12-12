@@ -41,6 +41,18 @@
       "name": "Rare Monster Modifiers",
       "where": "Any rare monster",
       "arena": "Not a boss. These are dangerous modifiers a rare monster can roll. Read the lines under its name before you engage."
+    },
+    {
+      "id": "the-executioner",
+      "name": "The Executioner",
+      "where": "Act 1 · Ogham Village",
+      "arena": "A burning village yard. Rings of embers keep appearing on the ground, so always know where the clear ground is."
+    },
+    {
+      "id": "manassa-the-serpent-queen",
+      "name": "Manassa, the Serpent Queen",
+      "where": "Map boss (Steaming Springs)",
+      "arena": "A round sandy arena ringed by rocks."
     }
   ],
   "attacks": [
@@ -639,6 +651,173 @@
       "danger": "grave-risk",
       "clip": "clips/lachlann-leaping-strike.webm",
       "poster": "clips/lachlann-leaping-strike.jpg"
+    },
+    {
+      "aka": [
+        "flaming spear",
+        "fire streak",
+        "ember ring"
+      ],
+      "cues": [
+        "Ground effect",
+        "Glow or flash"
+      ],
+      "damage": "Fire",
+      "status": "unconfirmed",
+      "added": "2026-12-12",
+      "epitaph": "Here lies an Exile who stood inside the ring of embers.",
+      "id": "executioner-fire-lance",
+      "boss": "the-executioner",
+      "name": "Fire Lance",
+      "tell": "Rings of glowing embers appear on the ground around you. Then a flaming lance streaks in from the edge of the screen in a straight line and explodes where it lands.",
+      "shape": "Line or beam",
+      "where": "Chasing you",
+      "warning": "~1.5 seconds after the rings appear",
+      "answer": [
+        "Dodge roll",
+        "Move out"
+      ],
+      "danger": "instant-burial",
+      "clip": "clips/executioner-fire-lance.webm",
+      "poster": "clips/executioner-fire-lance.jpg"
+    },
+    {
+      "aka": [
+        "fire explosion",
+        "fire bomb",
+        "big fire burst",
+        "burning ground"
+      ],
+      "cues": [
+        "Glow or flash",
+        "Ground effect"
+      ],
+      "damage": "Fire",
+      "status": "unconfirmed",
+      "added": "2026-12-12",
+      "epitaph": "",
+      "id": "executioner-lance-eruption",
+      "boss": "the-executioner",
+      "name": "Lance Eruption",
+      "tell": "A glowing lance lands and sticks in the ground. About a second later it erupts in a huge burst of fire and leaves the area burning.",
+      "shape": "Circle",
+      "where": "Random spots",
+      "warning": "~1 second",
+      "answer": [
+        "Get away"
+      ],
+      "danger": "grave-risk",
+      "clip": "clips/executioner-lance-eruption.webm",
+      "poster": "clips/executioner-lance-eruption.jpg"
+    },
+    {
+      "aka": [
+        "dust cloud",
+        "comes out of the sand",
+        "burrow"
+      ],
+      "cues": [
+        "Ground effect",
+        "Boss animation"
+      ],
+      "damage": "Unknown",
+      "status": "unconfirmed",
+      "added": "2026-12-12",
+      "epitaph": "",
+      "id": "manassa-sand-emergence",
+      "boss": "manassa-the-serpent-queen",
+      "name": "Sand Emergence",
+      "tell": "A dust cloud rises from the sand, then she bursts out of it and slithers toward you.",
+      "shape": "Circle",
+      "where": "Around the boss",
+      "warning": "~1 second",
+      "answer": [
+        "Get away"
+      ],
+      "danger": "scratch",
+      "clip": "clips/manassa-sand-emergence.webm",
+      "poster": "clips/manassa-sand-emergence.jpg"
+    },
+    {
+      "aka": [
+        "jump in",
+        "pounce",
+        "leap"
+      ],
+      "cues": [
+        "Boss animation"
+      ],
+      "damage": "Unknown",
+      "status": "unconfirmed",
+      "added": "2026-12-12",
+      "epitaph": "",
+      "id": "karash-ambush-leap",
+      "boss": "karash-the-dune-dweller",
+      "name": "Ambush Leap",
+      "tell": "His shadow sweeps across the sand from off-screen, then he leaps in and lands right next to you, swinging his claws.",
+      "shape": "Circle",
+      "where": "Chasing you",
+      "warning": "~1 second (watch for the shadow)",
+      "answer": [
+        "Dodge roll"
+      ],
+      "danger": "grave-risk",
+      "clip": "clips/karash-ambush-leap.webm",
+      "poster": "clips/karash-ambush-leap.jpg"
+    },
+    {
+      "aka": [
+        "cracks",
+        "ground crack",
+        "circle of cracks"
+      ],
+      "cues": [
+        "Ground effect"
+      ],
+      "damage": "Unknown",
+      "status": "unconfirmed",
+      "added": "2026-12-12",
+      "epitaph": "",
+      "id": "karash-sand-fissure",
+      "boss": "karash-the-dune-dweller",
+      "name": "Sand Fissure",
+      "tell": "Cracks spread across the sand in a wide curving line around you as he circles underground.",
+      "shape": "Arc or sweep",
+      "where": "Around the boss",
+      "warning": "A couple of seconds",
+      "answer": [
+        "Move out"
+      ],
+      "danger": "scratch",
+      "clip": "clips/karash-sand-fissure.webm",
+      "poster": "clips/karash-sand-fissure.jpg"
+    },
+    {
+      "aka": [
+        "green pools",
+        "poison ground",
+        "green puddles"
+      ],
+      "cues": [
+        "Ground effect"
+      ],
+      "damage": "Unknown",
+      "status": "unconfirmed",
+      "added": "2026-12-12",
+      "epitaph": "",
+      "id": "karash-venom-pools",
+      "boss": "karash-the-dune-dweller",
+      "name": "Venom Pools",
+      "tell": "Dark green pools of venom splash down around the arena, one after another, and stay on the ground.",
+      "shape": "Ground pool",
+      "where": "Random spots",
+      "warning": "They stay for a while",
+      "answer": [
+        "Move out"
+      ],
+      "danger": "scratch",
+      "clip": "clips/karash-venom-pools.webm",
+      "poster": "clips/karash-venom-pools.jpg"
     }
   ]
 }
