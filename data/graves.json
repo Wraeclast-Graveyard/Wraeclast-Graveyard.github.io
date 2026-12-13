@@ -107,6 +107,54 @@
    "name": "Jamanra, the Abomination",
    "where": "Act 2 · The Dreadnought (Saddle of the Dreadnought)",
    "arena": "A round platform on top of the Dreadnought. Halfway through, a sandstorm swallows the arena."
+  },
+  {
+   "id": "azmadi-the-faridun-prince",
+   "name": "Azmadi, the Faridun Prince",
+   "where": "Act 2 (zone to confirm)",
+   "arena": "A dark tiled hall with carved stone walls."
+  },
+  {
+   "id": "mektul-the-forgemaster",
+   "name": "Mektul, the Forgemaster",
+   "where": "Act 3 · The Molten Vault",
+   "arena": "A forge floor next to a big pool of molten metal."
+  },
+  {
+   "id": "ignagduk-the-bog-witch",
+   "name": "Ignagduk, the Bog Witch",
+   "where": "Act 3 · Jungle Ruins (zone to confirm)",
+   "arena": "An open dirt clearing in the jungle."
+  },
+  {
+   "id": "the-queen-of-filth",
+   "name": "The Queen of Filth",
+   "where": "Act 3 · Apex of Filth (Pool of Depravity)",
+   "arena": "A round stone platform ringed with rubble."
+  },
+  {
+   "id": "viper-napuatzi",
+   "name": "Viper Napuatzi",
+   "where": "Act 3 · Utzaal",
+   "arena": "A walled stone courtyard."
+  },
+  {
+   "id": "doryani-royal-thaumaturge",
+   "name": "Doryani, Royal Thaumaturge",
+   "where": "Act 3 · end of act (zone to confirm)",
+   "arena": "A round arena with a glowing blue ring; he fights inside a huge mech."
+  },
+  {
+   "id": "diamora-the-song-of-death",
+   "name": "Diamora, the Song of Death",
+   "where": "Zone to confirm",
+   "arena": "A dark cave ledge with glowing jellyfish lights."
+  },
+  {
+   "id": "the-great-white-one",
+   "name": "The Great White One",
+   "where": "Act 4 (zone to confirm)",
+   "arena": "A sandy beach next to the jungle."
   }
  ],
  "attacks": [
@@ -2023,6 +2071,499 @@
    "danger": "instant-burial",
    "clip": "clips/jamanra-burning-sun.webm",
    "poster": "clips/jamanra-burning-sun.jpg"
+  },
+  {
+   "aka": [],
+   "cues": [
+    "Glow or flash"
+   ],
+   "damage": "Fire",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "jamanra-sky-strike",
+   "boss": "jamanra-the-abomination",
+   "name": "Sky Strike",
+   "tell": "A beam of fire crashes down from the sky onto you and sprays embers everywhere.",
+   "shape": "Circle",
+   "where": "Under you",
+   "warning": "~1 second",
+   "answer": [
+    "Dodge roll"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/jamanra-sky-strike.webm",
+   "poster": "clips/jamanra-sky-strike.jpg"
+  },
+  {
+   "aka": [
+    "sand ring",
+    "whirlwind"
+   ],
+   "cues": [
+    "Ground effect",
+    "Screen shake"
+   ],
+   "damage": "Physical",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "azmadi-sand-vortex",
+   "boss": "azmadi-the-faridun-prince",
+   "name": "Sand Vortex",
+   "tell": "A huge ring of swirling sand forms around him and closes in, with sand blasting inside it.",
+   "shape": "Circle",
+   "where": "Around the boss",
+   "warning": "~2 seconds",
+   "answer": [
+    "Get away"
+   ],
+   "danger": "instant-burial",
+   "clip": "clips/azmadi-sand-vortex.webm",
+   "poster": "clips/azmadi-sand-vortex.jpg"
+  },
+  {
+   "aka": [],
+   "cues": [
+    "Boss animation",
+    "Glow or flash"
+   ],
+   "damage": "Physical",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "azmadi-spear-thrust",
+   "boss": "azmadi-the-faridun-prince",
+   "name": "Spear Thrust",
+   "tell": "He lunges with his spear and a long golden streak shoots straight through the hall.",
+   "shape": "Line or beam",
+   "where": "Chasing you",
+   "warning": "~1 second",
+   "answer": [
+    "Dodge roll"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/azmadi-spear-thrust.webm",
+   "poster": "clips/azmadi-spear-thrust.jpg"
+  },
+  {
+   "aka": [
+    "lava flood"
+   ],
+   "cues": [
+    "Ground effect"
+   ],
+   "damage": "Fire",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "mektul-molten-rivers",
+   "boss": "mektul-the-forgemaster",
+   "name": "Molten Rivers",
+   "tell": "Rivers of molten metal pour out of the pool and flood across the floor in wide stripes.",
+   "shape": "Ground pool",
+   "where": "Random spots",
+   "warning": "~2 seconds",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "instant-burial",
+   "clip": "clips/mektul-molten-rivers.webm",
+   "poster": "clips/mektul-molten-rivers.jpg"
+  },
+  {
+   "aka": [],
+   "cues": [
+    "Boss animation"
+   ],
+   "damage": "Fire",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "mektul-hammer-sparks",
+   "boss": "mektul-the-forgemaster",
+   "name": "Hammer Sparks",
+   "tell": "He swings his hammer and it hits the floor in a burst of sparks.",
+   "shape": "Circle",
+   "where": "Around the boss",
+   "warning": "~1 second",
+   "answer": [
+    "Dodge roll"
+   ],
+   "danger": "scratch",
+   "clip": "clips/mektul-hammer-sparks.webm",
+   "poster": "clips/mektul-hammer-sparks.jpg"
+  },
+  {
+   "aka": [
+    "rune circle"
+   ],
+   "cues": [
+    "Ground effect",
+    "Glow or flash"
+   ],
+   "damage": "Fire",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "mektul-forge-glyph",
+   "boss": "mektul-the-forgemaster",
+   "name": "Forge Glyph",
+   "tell": "Glowing rune rings spread out on the floor around him, then fire bursts up out of them.",
+   "shape": "Circle",
+   "where": "Around the boss",
+   "warning": "~1 second",
+   "answer": [
+    "Get away"
+   ],
+   "danger": "instant-burial",
+   "clip": "clips/mektul-forge-glyph.webm",
+   "poster": "clips/mektul-forge-glyph.jpg"
+  },
+  {
+   "aka": [],
+   "cues": [
+    "Ground effect"
+   ],
+   "damage": "Fire",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "mektul-ember-fan",
+   "boss": "mektul-the-forgemaster",
+   "name": "Ember Fan",
+   "tell": "Cracks full of hot embers race across the floor away from him in a fan.",
+   "shape": "Cone",
+   "where": "Around the boss",
+   "warning": "~1 second",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/mektul-ember-fan.webm",
+   "poster": "clips/mektul-ember-fan.jpg"
+  },
+  {
+   "aka": [],
+   "cues": [
+    "Glow or flash"
+   ],
+   "damage": "Fire",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "mektul-spark-spray",
+   "boss": "mektul-the-forgemaster",
+   "name": "Spark Spray",
+   "tell": "A wide spray of molten sparks shoots out across the floor.",
+   "shape": "Cone",
+   "where": "Chasing you",
+   "warning": "~1 second",
+   "answer": [
+    "Dodge roll"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/mektul-spark-spray.webm",
+   "poster": "clips/mektul-spark-spray.jpg"
+  },
+  {
+   "aka": [
+    "fire nova"
+   ],
+   "cues": [
+    "Glow or flash",
+    "Ground effect"
+   ],
+   "damage": "Fire",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "ignagduk-fire-ring",
+   "boss": "ignagduk-the-bog-witch",
+   "name": "Fire Ring",
+   "tell": "A ring of fire bursts out all around her and leaves the ground burning.",
+   "shape": "Circle",
+   "where": "Around the boss",
+   "warning": "~1 second",
+   "answer": [
+    "Get away"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/ignagduk-fire-ring.webm",
+   "poster": "clips/ignagduk-fire-ring.jpg"
+  },
+  {
+   "aka": [
+    "green gas"
+   ],
+   "cues": [
+    "Ground effect"
+   ],
+   "damage": "Chaos",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "queen-filth-cloud",
+   "boss": "the-queen-of-filth",
+   "name": "Filth Cloud",
+   "tell": "A green cloud of filth spreads on the floor where she stands.",
+   "shape": "Ground pool",
+   "where": "Around the boss",
+   "warning": "~2 seconds",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "scratch",
+   "clip": "clips/queen-filth-cloud.webm",
+   "poster": "clips/queen-filth-cloud.jpg"
+  },
+  {
+   "aka": [],
+   "cues": [
+    "Ground effect"
+   ],
+   "damage": "Physical",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "queen-blood-ring",
+   "boss": "the-queen-of-filth",
+   "name": "Blood Ring",
+   "tell": "She leaps in and a red ring of blood marks the floor around her.",
+   "shape": "Circle",
+   "where": "Around the boss",
+   "warning": "~1 second",
+   "answer": [
+    "Get away"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/queen-blood-ring.webm",
+   "poster": "clips/queen-blood-ring.jpg"
+  },
+  {
+   "aka": [
+    "green pool"
+   ],
+   "cues": [
+    "Ground effect"
+   ],
+   "damage": "Chaos",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "napuatzi-poison-pool",
+   "boss": "viper-napuatzi",
+   "name": "Poison Pool",
+   "tell": "He leaps in and leaves a big green pool of poison on the floor.",
+   "shape": "Ground pool",
+   "where": "Under you",
+   "warning": "~1 second",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/napuatzi-poison-pool.webm",
+   "poster": "clips/napuatzi-poison-pool.jpg"
+  },
+  {
+   "aka": [
+    "green javelins"
+   ],
+   "cues": [
+    "Glow or flash"
+   ],
+   "damage": "Chaos",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "napuatzi-venom-spears",
+   "boss": "viper-napuatzi",
+   "name": "Venom Spears",
+   "tell": "Green spears fly across the courtyard in straight lines.",
+   "shape": "Projectiles",
+   "where": "Chasing you",
+   "warning": "~1 second",
+   "answer": [
+    "Dodge roll"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/napuatzi-venom-spears.webm",
+   "poster": "clips/napuatzi-venom-spears.jpg"
+  },
+  {
+   "aka": [
+    "flamethrower"
+   ],
+   "cues": [
+    "Boss animation",
+    "Glow or flash"
+   ],
+   "damage": "Fire",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "doryani-flame-cannon",
+   "boss": "doryani-royal-thaumaturge",
+   "name": "Flame Cannon",
+   "tell": "An arm of the mech fires a long jet of flame and sweeps it across the arena.",
+   "shape": "Line or beam",
+   "where": "Chasing you",
+   "warning": "~1 second",
+   "answer": [
+    "Dodge roll"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/doryani-flame-cannon.webm",
+   "poster": "clips/doryani-flame-cannon.jpg"
+  },
+  {
+   "aka": [
+    "phase change"
+   ],
+   "cues": [
+    "Glow or flash",
+    "Screen shake"
+   ],
+   "damage": "Lightning",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "doryani-mech-collapse",
+   "boss": "doryani-royal-thaumaturge",
+   "name": "Mech Collapse",
+   "tell": "The mech glows blue and blows apart, scattering huge pieces across the arena.",
+   "shape": "Whole arena",
+   "where": "Around the boss",
+   "warning": "~1 second",
+   "answer": [
+    "Get away"
+   ],
+   "danger": "instant-burial",
+   "clip": "clips/doryani-mech-collapse.webm",
+   "poster": "clips/doryani-mech-collapse.jpg"
+  },
+  {
+   "aka": [
+    "red bolts"
+   ],
+   "cues": [
+    "Glow or flash"
+   ],
+   "damage": "Lightning",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "doryani-blood-lightning",
+   "boss": "doryani-royal-thaumaturge",
+   "name": "Blood Lightning",
+   "tell": "Red lightning bolts strike down on spots around the arena.",
+   "shape": "Circle",
+   "where": "Random spots",
+   "warning": "~1 second",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/doryani-blood-lightning.webm",
+   "poster": "clips/doryani-blood-lightning.jpg"
+  },
+  {
+   "aka": [],
+   "cues": [
+    "Glow or flash"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "doryani-arm-beam",
+   "boss": "doryani-royal-thaumaturge",
+   "name": "Arm Beam",
+   "tell": "A mech arm charges up and fires a bright beam across the floor.",
+   "shape": "Line or beam",
+   "where": "Chasing you",
+   "warning": "~1 second",
+   "answer": [
+    "Dodge roll"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/doryani-arm-beam.webm",
+   "poster": "clips/doryani-arm-beam.jpg"
+  },
+  {
+   "aka": [
+    "scream",
+    "sound wave"
+   ],
+   "cues": [
+    "Boss animation",
+    "Sound cue"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "diamora-death-song",
+   "boss": "diamora-the-song-of-death",
+   "name": "Death Song",
+   "tell": "She screams and a wide pale cone of sound blasts out across the ledge.",
+   "shape": "Cone",
+   "where": "Around the boss",
+   "warning": "~1 second",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "instant-burial",
+   "clip": "clips/diamora-death-song.webm",
+   "poster": "clips/diamora-death-song.jpg"
+  },
+  {
+   "aka": [],
+   "cues": [
+    "Glow or flash"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "diamora-sweeping-song",
+   "boss": "diamora-the-song-of-death",
+   "name": "Sweeping Song",
+   "tell": "A pale wall of sound sweeps across the ledge from the edge of the arena.",
+   "shape": "Arc or sweep",
+   "where": "Random spots",
+   "warning": "~2 seconds",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/diamora-sweeping-song.webm",
+   "poster": "clips/diamora-sweeping-song.jpg"
+  },
+  {
+   "aka": [
+    "burrow"
+   ],
+   "cues": [
+    "Ground effect"
+   ],
+   "damage": "Physical",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "great-white-sand-dive",
+   "boss": "the-great-white-one",
+   "name": "Sand Dive",
+   "tell": "It dives into the sand, a ring of churned sand shows where it is, then it bursts back out.",
+   "shape": "Circle",
+   "where": "Chasing you",
+   "warning": "~1 second",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/great-white-sand-dive.webm",
+   "poster": "clips/great-white-sand-dive.jpg"
   }
  ]
 }
