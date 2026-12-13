@@ -1,823 +1,1722 @@
 {
-  "bosses": [
-    {
-      "id": "karash-the-dune-dweller",
-      "name": "Karash, The Dune Dweller",
-      "where": "Map boss (Waystone)",
-      "arena": "Open sand pit. Ground pools build up as the fight goes on, so your safe space shrinks."
-    },
-    {
-      "id": "the-devourer",
-      "name": "The Devourer",
-      "where": "Act 1 · Mud Burrow",
-      "arena": "A dark burrow. It spends much of the fight underground, so watch the floor as much as the bug."
-    },
-    {
-      "id": "the-brambleghast",
-      "name": "The Brambleghast",
-      "where": "Campaign (zone to confirm)",
-      "arena": "A dark thicket of roots. Its purple magic is the only bright thing in the room, so follow the glow."
-    },
-    {
-      "id": "the-rust-king",
-      "name": "The Rust King",
-      "where": "Campaign (zone to confirm)",
-      "arena": "Dim, cluttered ground, with Ancient Ezomyte adds joining in."
-    },
-    {
-      "id": "draven-the-eternal-praetor",
-      "name": "Draven, the Eternal Praetor",
-      "where": "Act 1 · Mausoleum of the Praetor",
-      "arena": "A stone hall. A green spectral ghost fights alongside him and sends blades across the room."
-    },
-    {
-      "id": "lachlann-of-endless-lament",
-      "name": "Lachlann of Endless Lament",
-      "where": "Act 1 · Cemetery of the Eternals",
-      "arena": "A graveyard full of tombs and headstones to get caught on, so keep your escape routes open."
-    },
-    {
-      "id": "rare-monster-modifiers",
-      "name": "Rare Monster Modifiers",
-      "where": "Any rare monster",
-      "arena": "Not a boss. These are dangerous modifiers a rare monster can roll. Read the lines under its name before you engage."
-    },
-    {
-      "id": "the-executioner",
-      "name": "The Executioner",
-      "where": "Act 1 · Ogham Village",
-      "arena": "A burning village yard. Rings of embers keep appearing on the ground, so always know where the clear ground is."
-    },
-    {
-      "id": "manassa-the-serpent-queen",
-      "name": "Manassa, the Serpent Queen",
-      "where": "Map boss (Steaming Springs)",
-      "arena": "A round sandy arena ringed by rocks."
-    }
-  ],
-  "attacks": [
-    {
-      "id": "karash-burrow-eruption",
-      "boss": "karash-the-dune-dweller",
-      "name": "Burrow Eruption",
-      "aka": [
-        "burrow",
-        "sand eruption",
-        "pops out of the ground"
-      ],
-      "tell": "He tunnels under the sand. A patch of ground near you starts churning and spitting dirt, then he bursts straight up out of it.",
-      "cues": [
-        "Ground effect",
-        "Rumble"
-      ],
-      "shape": "Circle",
-      "where": "Under you",
-      "warning": "~2 seconds",
-      "answer": [
-        "Dodge roll",
-        "Move out"
-      ],
-      "damage": "Unknown",
-      "danger": "grave-risk",
-      "epitaph": "Here lies an Exile who stood on the churning sand.",
-      "clip": "clips/karash-burrow-eruption.webm",
-      "poster": "clips/karash-burrow-eruption.jpg",
-      "status": "unconfirmed",
-      "added": "2026-12-05"
-    },
-    {
-      "aka": [
-        "red glow",
-        "comes up under you",
-        "emerge"
-      ],
-      "cues": [
-        "Ground effect",
-        "Glow or flash"
-      ],
-      "damage": "Unknown",
-      "status": "unconfirmed",
-      "added": "2026-12-12",
-      "epitaph": "Here lies an Exile who mistook the red glow for a campfire.",
-      "id": "devourer-burrow-ambush",
-      "boss": "the-devourer",
-      "name": "Burrow Ambush",
-      "tell": "It vanishes underground. A pulsing red glow appears on the floor, and a moment later it bursts up out of that spot.",
-      "shape": "Circle",
-      "where": "Random spots",
-      "warning": "~1.5 seconds",
-      "answer": [
-        "Move out"
-      ],
-      "danger": "grave-risk",
-      "clip": "clips/devourer-burrow-ambush.webm",
-      "poster": "clips/devourer-burrow-ambush.jpg"
-    },
-    {
-      "aka": [
-        "green spit",
-        "poison spray",
-        "vomit"
-      ],
-      "cues": [
-        "Boss animation",
-        "Glow or flash"
-      ],
-      "damage": "Unknown",
-      "status": "unconfirmed",
-      "added": "2026-12-12",
-      "epitaph": "",
-      "id": "devourer-acid-spray",
-      "boss": "the-devourer",
-      "name": "Acid Spray",
-      "tell": "It rears up and its belly glows yellow-green, then it sprays a stream of acid straight ahead.",
-      "shape": "Line or beam",
-      "where": "Around the boss",
-      "warning": "~1 second",
-      "answer": [
-        "Dodge roll",
-        "Get away"
-      ],
-      "danger": "grave-risk",
-      "clip": "clips/devourer-acid-spray.webm",
-      "poster": "clips/devourer-acid-spray.jpg"
-    },
-    {
-      "aka": [
-        "belly flop",
-        "green ring slam",
-        "crush"
-      ],
-      "cues": [
-        "Boss animation",
-        "Glow or flash",
-        "Ground effect"
-      ],
-      "damage": "Unknown",
-      "status": "unconfirmed",
-      "added": "2026-12-12",
-      "epitaph": "Here lies an Exile who stood under the belly to admire the glow.",
-      "id": "devourer-body-slam",
-      "boss": "the-devourer",
-      "name": "Rearing Body Slam",
-      "tell": "It rears straight up with its glowing yellow-green belly facing you, then crashes down and sends a ring of acid rushing out around itself.",
-      "shape": "Circle",
-      "where": "Around the boss",
-      "warning": "~1.5 seconds",
-      "answer": [
-        "Dodge roll",
-        "Get away"
-      ],
-      "danger": "instant-burial",
-      "clip": "clips/devourer-body-slam.webm",
-      "poster": "clips/devourer-body-slam.jpg"
-    },
-    {
-      "aka": [
-        "flesh larva",
-        "grubs",
-        "adds"
-      ],
-      "cues": [
-        "Boss animation",
-        "Ground effect"
-      ],
-      "damage": "Unknown",
-      "status": "unconfirmed",
-      "added": "2026-12-12",
-      "epitaph": "",
-      "id": "devourer-larva-brood",
-      "boss": "the-devourer",
-      "name": "Larva Brood",
-      "tell": "It dives into the ground in a spray of dirt and leaves Flesh Larvae wriggling behind. A red glow then marks where it will come back up.",
-      "shape": "Whole arena",
-      "where": "Random spots",
-      "warning": "~2 seconds",
-      "answer": [
-        "Kill the adds",
-        "Move out"
-      ],
-      "danger": "scratch",
-      "clip": "clips/devourer-larva-brood.webm",
-      "poster": "clips/devourer-larva-brood.jpg"
-    },
-    {
-      "aka": [
-        "purple nova",
-        "purple thorns",
-        "orbs explode"
-      ],
-      "cues": [
-        "Glow or flash",
-        "Boss animation"
-      ],
-      "damage": "Unknown",
-      "status": "unconfirmed",
-      "added": "2026-12-12",
-      "epitaph": "",
-      "id": "brambleghast-shard-burst",
-      "boss": "the-brambleghast",
-      "name": "Shard Burst",
-      "tell": "Purple energy gathers on its body and purple orbs appear around it. The orbs then fire purple shards out in every direction.",
-      "shape": "Projectiles",
-      "where": "Around the boss",
-      "warning": "~1 second",
-      "answer": [
-        "Get away",
-        "Dodge roll"
-      ],
-      "danger": "grave-risk",
-      "clip": "clips/brambleghast-shard-burst.webm",
-      "poster": "clips/brambleghast-shard-burst.jpg"
-    },
-    {
-      "aka": [
-        "purple wisps",
-        "purple orbs",
-        "floating lights"
-      ],
-      "cues": [
-        "Glow or flash"
-      ],
-      "damage": "Unknown",
-      "status": "unconfirmed",
-      "added": "2026-12-12",
-      "epitaph": "",
-      "id": "brambleghast-wisp-swarm",
-      "boss": "the-brambleghast",
-      "name": "Wisp Swarm",
-      "tell": "A cluster of bright purple wisps floats out of it and drifts after you. They pop when they reach you.",
-      "shape": "Projectiles",
-      "where": "Chasing you",
-      "warning": "Several seconds",
-      "answer": [
-        "Get away",
-        "Dodge roll"
-      ],
-      "danger": "scratch",
-      "clip": "clips/brambleghast-wisp-swarm.webm",
-      "poster": "clips/brambleghast-wisp-swarm.jpg"
-    },
-    {
-      "aka": [
-        "red spikes",
-        "spike nova",
-        "red explosion"
-      ],
-      "cues": [
-        "Glow or flash",
-        "Boss animation"
-      ],
-      "damage": "Unknown",
-      "status": "unconfirmed",
-      "added": "2026-12-12",
-      "epitaph": "",
-      "id": "rust-king-rust-burst",
-      "boss": "the-rust-king",
-      "name": "Rust Burst",
-      "tell": "The red core in its chest flares brighter for a split second, then jagged red spikes burst out all around it.",
-      "shape": "Circle",
-      "where": "Around the boss",
-      "warning": "Under 1 second",
-      "answer": [
-        "Get away",
-        "Dodge roll"
-      ],
-      "danger": "grave-risk",
-      "clip": "clips/rust-king-rust-burst.webm",
-      "poster": "clips/rust-king-rust-burst.jpg"
-    },
-    {
-      "aka": [
-        "green swords",
-        "blade nova",
-        "ghost blades"
-      ],
-      "cues": [
-        "Boss animation",
-        "Glow or flash"
-      ],
-      "damage": "Unknown",
-      "status": "unconfirmed",
-      "added": "2026-12-12",
-      "epitaph": "Here lies an Exile who hugged the Praetor a little too long.",
-      "id": "draven-spectral-blade-fan",
-      "boss": "draven-the-eternal-praetor",
-      "name": "Spectral Blade Fan",
-      "tell": "Draven pulls back, then throws a wide fan of glowing green spectral blades outward. Point blank, almost all of them hit.",
-      "shape": "Projectiles",
-      "where": "Around the boss",
-      "warning": "~1 second",
-      "answer": [
-        "Get away",
-        "Dodge roll"
-      ],
-      "danger": "instant-burial",
-      "clip": "clips/draven-spectral-blade-fan.webm",
-      "poster": "clips/draven-spectral-blade-fan.jpg"
-    },
-    {
-      "aka": [
-        "green circle",
-        "blade cage",
-        "green ring"
-      ],
-      "cues": [
-        "Ground effect",
-        "Glow or flash"
-      ],
-      "damage": "Unknown",
-      "status": "unconfirmed",
-      "added": "2026-12-12",
-      "epitaph": "",
-      "id": "draven-spectral-ring",
-      "boss": "draven-the-eternal-praetor",
-      "name": "Spectral Ring",
-      "tell": "His spectral ghost raises its arms and a green circle is drawn on the ground around you. Then blades stab inward from the ring's edge.",
-      "shape": "Circle",
-      "where": "Under you",
-      "warning": "~1 second",
-      "answer": [
-        "Dodge roll",
-        "Move out"
-      ],
-      "danger": "grave-risk",
-      "clip": "clips/draven-spectral-ring.webm",
-      "poster": "clips/draven-spectral-ring.jpg"
-    },
-    {
-      "aka": [
-        "green scythe",
-        "green sweeps",
-        "spin"
-      ],
-      "cues": [
-        "Boss animation",
-        "Glow or flash"
-      ],
-      "damage": "Unknown",
-      "status": "unconfirmed",
-      "added": "2026-12-12",
-      "epitaph": "",
-      "id": "lachlann-spectral-scythes",
-      "boss": "lachlann-of-endless-lament",
-      "name": "Spectral Scythes",
-      "tell": "Lachlann swings again and again, and each swing sends out a curved green spectral scythe around him.",
-      "shape": "Arc or sweep",
-      "where": "Around the boss",
-      "warning": "Short, with repeated swings",
-      "answer": [
-        "Get away"
-      ],
-      "danger": "grave-risk",
-      "clip": "clips/lachlann-spectral-scythes.webm",
-      "poster": "clips/lachlann-spectral-scythes.jpg"
-    },
-    {
-      "aka": [
-        "red slash",
-        "red claw",
-        "dash"
-      ],
-      "cues": [
-        "Boss animation",
-        "Glow or flash"
-      ],
-      "damage": "Unknown",
-      "status": "unconfirmed",
-      "added": "2026-12-12",
-      "epitaph": "",
-      "id": "lachlann-crimson-lunge",
-      "boss": "lachlann-of-endless-lament",
-      "name": "Crimson Lunge",
-      "tell": "He crouches low, then tears across the ground toward you in a streak of red claws.",
-      "shape": "Line or beam",
-      "where": "Chasing you",
-      "warning": "Under 1 second",
-      "answer": [
-        "Dodge roll"
-      ],
-      "danger": "grave-risk",
-      "clip": "clips/lachlann-crimson-lunge.webm",
-      "poster": "clips/lachlann-crimson-lunge.jpg"
-    },
-    {
-      "aka": [
-        "green orb",
-        "green explosion",
-        "soul burst"
-      ],
-      "cues": [
-        "Glow or flash"
-      ],
-      "damage": "Unknown",
-      "status": "unconfirmed",
-      "added": "2026-12-12",
-      "epitaph": "Here lies an Exile who thought the green light was a waypoint.",
-      "id": "lachlann-soul-orb",
-      "boss": "lachlann-of-endless-lament",
-      "name": "Soul Orb",
-      "tell": "A glowing green orb flies at you and explodes in a bright green burst where it lands. It often follows a melee combo.",
-      "shape": "Circle",
-      "where": "Under you",
-      "warning": "~1 second",
-      "answer": [
-        "Dodge roll",
-        "Move out"
-      ],
-      "danger": "instant-burial",
-      "clip": "clips/lachlann-soul-orb.webm",
-      "poster": "clips/lachlann-soul-orb.jpg"
-    },
-    {
-      "aka": [
-        "blue rings",
-        "lightning circles",
-        "blue runes"
-      ],
-      "cues": [
-        "Ground effect",
-        "Glow or flash"
-      ],
-      "damage": "Lightning",
-      "status": "unconfirmed",
-      "added": "2026-12-12",
-      "epitaph": "Here lies an Exile who never read the fine print under the name.",
-      "id": "periodic-lightning-explosions",
-      "boss": "rare-monster-modifiers",
-      "name": "Periodic Lightning Explosions",
-      "tell": "A rare monster with this modifier leaves blue rings on the ground around it. Each ring charges for a couple of seconds, then detonates in lightning.",
-      "shape": "Circle",
-      "where": "Around the boss",
-      "warning": "~2.5 seconds",
-      "answer": [
-        "Move out"
-      ],
-      "danger": "grave-risk",
-      "clip": "clips/periodic-lightning-explosions.webm",
-      "poster": "clips/periodic-lightning-explosions.jpg"
-    },
-    {
-      "aka": [
-        "green puddle",
-        "acid pool",
-        "yellow ground"
-      ],
-      "cues": [
-        "Ground effect"
-      ],
-      "damage": "Unknown",
-      "status": "unconfirmed",
-      "added": "2026-12-12",
-      "epitaph": "",
-      "id": "devourer-acid-puddle",
-      "boss": "the-devourer",
-      "name": "Acid Puddle",
-      "tell": "After an Acid Spray, a yellow-green puddle of acid stays on the floor where the spray landed. Its edge is easy to miss in the dark.",
-      "shape": "Ground pool",
-      "where": "Random spots",
-      "warning": "It stays after the spray",
-      "answer": [
-        "Move out"
-      ],
-      "danger": "scratch",
-      "clip": "clips/devourer-acid-puddle.webm",
-      "poster": "clips/devourer-acid-puddle.jpg"
-    },
-    {
-      "aka": [
-        "red shards",
-        "rust spikes",
-        "red streaks"
-      ],
-      "cues": [
-        "Boss animation",
-        "Glow or flash"
-      ],
-      "damage": "Unknown",
-      "status": "unconfirmed",
-      "added": "2026-12-12",
-      "epitaph": "",
-      "id": "rust-king-shard-scatter",
-      "boss": "the-rust-king",
-      "name": "Shard Scatter",
-      "tell": "It hops back, then jagged red rust shards shoot outward across the ground in every direction.",
-      "shape": "Projectiles",
-      "where": "Around the boss",
-      "warning": "~1 second",
-      "answer": [
-        "Dodge roll",
-        "Get away"
-      ],
-      "danger": "grave-risk",
-      "clip": "clips/rust-king-shard-scatter.webm",
-      "poster": "clips/rust-king-shard-scatter.jpg"
-    },
-    {
-      "aka": [
-        "arm swing",
-        "big swipe",
-        "cleave"
-      ],
-      "cues": [
-        "Boss animation"
-      ],
-      "damage": "Unknown",
-      "status": "unconfirmed",
-      "added": "2026-12-12",
-      "epitaph": "",
-      "id": "rust-king-rusted-sweep",
-      "boss": "the-rust-king",
-      "name": "Rusted Sweep",
-      "tell": "It winds up and swings its huge rusted arm in a wide sweep in front of it.",
-      "shape": "Arc or sweep",
-      "where": "Around the boss",
-      "warning": "Under 1 second",
-      "answer": [
-        "Get away",
-        "Dodge roll"
-      ],
-      "danger": "grave-risk",
-      "clip": "clips/rust-king-rusted-sweep.webm",
-      "poster": "clips/rust-king-rusted-sweep.jpg"
-    },
-    {
-      "aka": [
-        "green wave",
-        "ring wave",
-        "spear slam",
-        "green ring expands"
-      ],
-      "cues": [
-        "Boss animation",
-        "Glow or flash"
-      ],
-      "damage": "Unknown",
-      "status": "unconfirmed",
-      "added": "2026-12-12",
-      "epitaph": "Here lies an Exile who tried to outrun a ring.",
-      "id": "draven-spear-shockwave",
-      "boss": "draven-the-eternal-praetor",
-      "name": "Spear Shockwave",
-      "tell": "Draven drives his crimson spear straight down into the floor, and a huge green spectral ring rushes outward across the whole room.",
-      "shape": "Whole arena",
-      "where": "Around the boss",
-      "warning": "~1 second",
-      "answer": [
-        "Dodge roll"
-      ],
-      "danger": "grave-risk",
-      "clip": "clips/draven-spear-shockwave.webm",
-      "poster": "clips/draven-spear-shockwave.jpg"
-    },
-    {
-      "aka": [
-        "red dash",
-        "blood trail",
-        "charge"
-      ],
-      "cues": [
-        "Boss animation",
-        "Glow or flash"
-      ],
-      "damage": "Unknown",
-      "status": "unconfirmed",
-      "added": "2026-12-12",
-      "epitaph": "",
-      "id": "draven-crimson-dash",
-      "boss": "draven-the-eternal-praetor",
-      "name": "Crimson Dash",
-      "tell": "He lunges forward and leaves a streak of blood and red light along the floor behind him.",
-      "shape": "Line or beam",
-      "where": "Chasing you",
-      "warning": "Under 1 second",
-      "answer": [
-        "Dodge roll"
-      ],
-      "danger": "grave-risk",
-      "clip": "clips/draven-crimson-dash.webm",
-      "poster": "clips/draven-crimson-dash.jpg"
-    },
-    {
-      "aka": [
-        "flying swords",
-        "green blades everywhere",
-        "ghost swords"
-      ],
-      "cues": [
-        "Glow or flash"
-      ],
-      "damage": "Unknown",
-      "status": "unconfirmed",
-      "added": "2026-12-12",
-      "epitaph": "",
-      "id": "draven-blade-storm",
-      "boss": "draven-the-eternal-praetor",
-      "name": "Spectral Blade Storm",
-      "tell": "Glowing green spectral blades start streaking across the room from off-screen, one volley after another, while Draven keeps fighting you.",
-      "shape": "Projectiles",
-      "where": "Random spots",
-      "warning": "Each blade is visible on the way in",
-      "answer": [
-        "Move out"
-      ],
-      "danger": "scratch",
-      "clip": "clips/draven-blade-storm.webm",
-      "poster": "clips/draven-blade-storm.jpg"
-    },
-    {
-      "aka": [
-        "jump",
-        "leap",
-        "pounce"
-      ],
-      "cues": [
-        "Boss animation"
-      ],
-      "damage": "Unknown",
-      "status": "unconfirmed",
-      "added": "2026-12-12",
-      "epitaph": "",
-      "id": "lachlann-leaping-strike",
-      "boss": "lachlann-of-endless-lament",
-      "name": "Leaping Strike",
-      "tell": "Lachlann crouches, then leaps high across the graveyard and comes down right on top of you.",
-      "shape": "Circle",
-      "where": "Chasing you",
-      "warning": "~1 second in the air",
-      "answer": [
-        "Dodge roll"
-      ],
-      "danger": "grave-risk",
-      "clip": "clips/lachlann-leaping-strike.webm",
-      "poster": "clips/lachlann-leaping-strike.jpg"
-    },
-    {
-      "aka": [
-        "flaming spear",
-        "fire streak",
-        "ember ring"
-      ],
-      "cues": [
-        "Ground effect",
-        "Glow or flash"
-      ],
-      "damage": "Fire",
-      "status": "unconfirmed",
-      "added": "2026-12-12",
-      "epitaph": "Here lies an Exile who stood inside the ring of embers.",
-      "id": "executioner-fire-lance",
-      "boss": "the-executioner",
-      "name": "Fire Lance",
-      "tell": "Rings of glowing embers appear on the ground around you. Then a flaming lance streaks in from the edge of the screen in a straight line and explodes where it lands.",
-      "shape": "Line or beam",
-      "where": "Chasing you",
-      "warning": "~1.5 seconds after the rings appear",
-      "answer": [
-        "Dodge roll",
-        "Move out"
-      ],
-      "danger": "instant-burial",
-      "clip": "clips/executioner-fire-lance.webm",
-      "poster": "clips/executioner-fire-lance.jpg"
-    },
-    {
-      "aka": [
-        "fire explosion",
-        "fire bomb",
-        "big fire burst",
-        "burning ground"
-      ],
-      "cues": [
-        "Glow or flash",
-        "Ground effect"
-      ],
-      "damage": "Fire",
-      "status": "unconfirmed",
-      "added": "2026-12-12",
-      "epitaph": "",
-      "id": "executioner-lance-eruption",
-      "boss": "the-executioner",
-      "name": "Lance Eruption",
-      "tell": "A glowing lance lands and sticks in the ground. About a second later it erupts in a huge burst of fire and leaves the area burning.",
-      "shape": "Circle",
-      "where": "Random spots",
-      "warning": "~1 second",
-      "answer": [
-        "Get away"
-      ],
-      "danger": "grave-risk",
-      "clip": "clips/executioner-lance-eruption.webm",
-      "poster": "clips/executioner-lance-eruption.jpg"
-    },
-    {
-      "aka": [
-        "dust cloud",
-        "comes out of the sand",
-        "burrow"
-      ],
-      "cues": [
-        "Ground effect",
-        "Boss animation"
-      ],
-      "damage": "Unknown",
-      "status": "unconfirmed",
-      "added": "2026-12-12",
-      "epitaph": "",
-      "id": "manassa-sand-emergence",
-      "boss": "manassa-the-serpent-queen",
-      "name": "Sand Emergence",
-      "tell": "A dust cloud rises from the sand, then she bursts out of it and slithers toward you.",
-      "shape": "Circle",
-      "where": "Around the boss",
-      "warning": "~1 second",
-      "answer": [
-        "Get away"
-      ],
-      "danger": "scratch",
-      "clip": "clips/manassa-sand-emergence.webm",
-      "poster": "clips/manassa-sand-emergence.jpg"
-    },
-    {
-      "aka": [
-        "jump in",
-        "pounce",
-        "leap"
-      ],
-      "cues": [
-        "Boss animation"
-      ],
-      "damage": "Unknown",
-      "status": "unconfirmed",
-      "added": "2026-12-12",
-      "epitaph": "",
-      "id": "karash-ambush-leap",
-      "boss": "karash-the-dune-dweller",
-      "name": "Ambush Leap",
-      "tell": "His shadow sweeps across the sand from off-screen, then he leaps in and lands right next to you, swinging his claws.",
-      "shape": "Circle",
-      "where": "Chasing you",
-      "warning": "~1 second (watch for the shadow)",
-      "answer": [
-        "Dodge roll"
-      ],
-      "danger": "grave-risk",
-      "clip": "clips/karash-ambush-leap.webm",
-      "poster": "clips/karash-ambush-leap.jpg"
-    },
-    {
-      "aka": [
-        "cracks",
-        "ground crack",
-        "circle of cracks"
-      ],
-      "cues": [
-        "Ground effect"
-      ],
-      "damage": "Unknown",
-      "status": "unconfirmed",
-      "added": "2026-12-12",
-      "epitaph": "",
-      "id": "karash-sand-fissure",
-      "boss": "karash-the-dune-dweller",
-      "name": "Sand Fissure",
-      "tell": "Cracks spread across the sand in a wide curving line around you as he circles underground.",
-      "shape": "Arc or sweep",
-      "where": "Around the boss",
-      "warning": "A couple of seconds",
-      "answer": [
-        "Move out"
-      ],
-      "danger": "scratch",
-      "clip": "clips/karash-sand-fissure.webm",
-      "poster": "clips/karash-sand-fissure.jpg"
-    },
-    {
-      "aka": [
-        "green pools",
-        "poison ground",
-        "green puddles"
-      ],
-      "cues": [
-        "Ground effect"
-      ],
-      "damage": "Unknown",
-      "status": "unconfirmed",
-      "added": "2026-12-12",
-      "epitaph": "",
-      "id": "karash-venom-pools",
-      "boss": "karash-the-dune-dweller",
-      "name": "Venom Pools",
-      "tell": "Dark green pools of venom splash down around the arena, one after another, and stay on the ground.",
-      "shape": "Ground pool",
-      "where": "Random spots",
-      "warning": "They stay for a while",
-      "answer": [
-        "Move out"
-      ],
-      "danger": "scratch",
-      "clip": "clips/karash-venom-pools.webm",
-      "poster": "clips/karash-venom-pools.jpg"
-    }
-  ]
+ "bosses": [
+  {
+   "id": "karash-the-dune-dweller",
+   "name": "Karash, The Dune Dweller",
+   "where": "Map boss (Waystone)",
+   "arena": "Open sand pit. Ground pools build up as the fight goes on, so your safe space shrinks."
+  },
+  {
+   "id": "the-devourer",
+   "name": "The Devourer",
+   "where": "Act 1 · Mud Burrow",
+   "arena": "A dark burrow. It spends much of the fight underground, so watch the floor as much as the bug."
+  },
+  {
+   "id": "the-brambleghast",
+   "name": "The Brambleghast",
+   "where": "Campaign (zone to confirm)",
+   "arena": "A dark thicket of roots. Its purple magic is the only bright thing in the room, so follow the glow."
+  },
+  {
+   "id": "the-rust-king",
+   "name": "The Rust King",
+   "where": "Campaign (zone to confirm)",
+   "arena": "Dim, cluttered ground, with Ancient Ezomyte adds joining in."
+  },
+  {
+   "id": "draven-the-eternal-praetor",
+   "name": "Draven, the Eternal Praetor",
+   "where": "Act 1 · Mausoleum of the Praetor",
+   "arena": "A stone hall. A green spectral ghost fights alongside him and sends blades across the room."
+  },
+  {
+   "id": "lachlann-of-endless-lament",
+   "name": "Lachlann of Endless Lament",
+   "where": "Act 1 · Cemetery of the Eternals",
+   "arena": "A graveyard full of tombs and headstones to get caught on, so keep your escape routes open."
+  },
+  {
+   "id": "rare-monster-modifiers",
+   "name": "Rare Monster Modifiers",
+   "where": "Any rare monster",
+   "arena": "Not a boss. These are dangerous modifiers a rare monster can roll. Read the lines under its name before you engage."
+  },
+  {
+   "id": "the-executioner",
+   "name": "The Executioner",
+   "where": "Act 1 · Ogham Village",
+   "arena": "A burning village yard. Rings of embers keep appearing on the ground, so always know where the clear ground is."
+  },
+  {
+   "id": "manassa-the-serpent-queen",
+   "name": "Manassa, the Serpent Queen",
+   "where": "Map boss (Steaming Springs)",
+   "arena": "A round sandy arena ringed by rocks."
+  },
+  {
+   "id": "candlemass-the-living-rite",
+   "name": "Candlemass, the Living Rite",
+   "where": "Act 1 · Ogham Manor area (zone to confirm)",
+   "arena": "A candle-lit stone hall."
+  },
+  {
+   "id": "count-geonor",
+   "name": "Count Geonor",
+   "where": "Act 1 · Ogham Manor",
+   "arena": "A dark, foggy stone arena. He fights mounted on a crimson wolf, then as Geonor, the Putrid Wolf."
+  },
+  {
+   "id": "moricar-the-fell-warden",
+   "name": "Moricar, the Fell Warden",
+   "where": "Act 1 (zone to confirm)",
+   "arena": "A square tiled courtyard."
+  },
+  {
+   "id": "rudja-the-dread-engineer",
+   "name": "Rudja, the Dread Engineer",
+   "where": "Act 2 · Mawdun Mine (Munitions Bunker)",
+   "arena": "A round metal platform with a drop on one side."
+  },
+  {
+   "id": "zalmarath-the-colossus",
+   "name": "Zalmarath, the Colossus",
+   "where": "Act 2 · The Titan Grotto",
+   "arena": "A small round platform; the giant towers over its edge."
+  },
+  {
+   "id": "iktab-and-ekbab",
+   "name": "Iktab, the Deathlord & Ekbab, Ancient Steed",
+   "where": "Act 2 · The Bone Pits",
+   "arena": "A wide pit full of giant bones. Two bosses, two health bars."
+  },
+  {
+   "id": "vornas-the-fell-flame",
+   "name": "Vornas, the Fell Flame",
+   "where": "Act 2 · by the Fortified Gate (zone to confirm)",
+   "arena": "A sandy ledge in front of a huge carved gate."
+  }
+ ],
+ "attacks": [
+  {
+   "id": "karash-burrow-eruption",
+   "boss": "karash-the-dune-dweller",
+   "name": "Burrow Eruption",
+   "aka": [
+    "burrow",
+    "sand eruption",
+    "pops out of the ground"
+   ],
+   "tell": "He tunnels under the sand. A patch of ground near you starts churning and spitting dirt, then he bursts straight up out of it.",
+   "cues": [
+    "Ground effect",
+    "Rumble"
+   ],
+   "shape": "Circle",
+   "where": "Under you",
+   "warning": "~2 seconds",
+   "answer": [
+    "Dodge roll",
+    "Move out"
+   ],
+   "damage": "Unknown",
+   "danger": "grave-risk",
+   "epitaph": "Here lies an Exile who stood on the churning sand.",
+   "clip": "clips/karash-burrow-eruption.webm",
+   "poster": "clips/karash-burrow-eruption.jpg",
+   "status": "unconfirmed",
+   "added": "2026-12-05"
+  },
+  {
+   "aka": [
+    "red glow",
+    "comes up under you",
+    "emerge"
+   ],
+   "cues": [
+    "Ground effect",
+    "Glow or flash"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-12",
+   "epitaph": "Here lies an Exile who mistook the red glow for a campfire.",
+   "id": "devourer-burrow-ambush",
+   "boss": "the-devourer",
+   "name": "Burrow Ambush",
+   "tell": "It vanishes underground. A pulsing red glow appears on the floor, and a moment later it bursts up out of that spot.",
+   "shape": "Circle",
+   "where": "Random spots",
+   "warning": "~1.5 seconds",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/devourer-burrow-ambush.webm",
+   "poster": "clips/devourer-burrow-ambush.jpg"
+  },
+  {
+   "aka": [
+    "green spit",
+    "poison spray",
+    "vomit"
+   ],
+   "cues": [
+    "Boss animation",
+    "Glow or flash"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-12",
+   "epitaph": "",
+   "id": "devourer-acid-spray",
+   "boss": "the-devourer",
+   "name": "Acid Spray",
+   "tell": "It rears up and its belly glows yellow-green, then it sprays a stream of acid straight ahead.",
+   "shape": "Line or beam",
+   "where": "Around the boss",
+   "warning": "~1 second",
+   "answer": [
+    "Dodge roll",
+    "Get away"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/devourer-acid-spray.webm",
+   "poster": "clips/devourer-acid-spray.jpg"
+  },
+  {
+   "aka": [
+    "belly flop",
+    "green ring slam",
+    "crush"
+   ],
+   "cues": [
+    "Boss animation",
+    "Glow or flash",
+    "Ground effect"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-12",
+   "epitaph": "Here lies an Exile who stood under the belly to admire the glow.",
+   "id": "devourer-body-slam",
+   "boss": "the-devourer",
+   "name": "Rearing Body Slam",
+   "tell": "It rears straight up with its glowing yellow-green belly facing you, then crashes down and sends a ring of acid rushing out around itself.",
+   "shape": "Circle",
+   "where": "Around the boss",
+   "warning": "~1.5 seconds",
+   "answer": [
+    "Dodge roll",
+    "Get away"
+   ],
+   "danger": "instant-burial",
+   "clip": "clips/devourer-body-slam.webm",
+   "poster": "clips/devourer-body-slam.jpg"
+  },
+  {
+   "aka": [
+    "flesh larva",
+    "grubs",
+    "adds"
+   ],
+   "cues": [
+    "Boss animation",
+    "Ground effect"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-12",
+   "epitaph": "",
+   "id": "devourer-larva-brood",
+   "boss": "the-devourer",
+   "name": "Larva Brood",
+   "tell": "It dives into the ground in a spray of dirt and leaves Flesh Larvae wriggling behind. A red glow then marks where it will come back up.",
+   "shape": "Whole arena",
+   "where": "Random spots",
+   "warning": "~2 seconds",
+   "answer": [
+    "Kill the adds",
+    "Move out"
+   ],
+   "danger": "scratch",
+   "clip": "clips/devourer-larva-brood.webm",
+   "poster": "clips/devourer-larva-brood.jpg"
+  },
+  {
+   "aka": [
+    "purple nova",
+    "purple thorns",
+    "orbs explode"
+   ],
+   "cues": [
+    "Glow or flash",
+    "Boss animation"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-12",
+   "epitaph": "",
+   "id": "brambleghast-shard-burst",
+   "boss": "the-brambleghast",
+   "name": "Shard Burst",
+   "tell": "Purple energy gathers on its body and purple orbs appear around it. The orbs then fire purple shards out in every direction.",
+   "shape": "Projectiles",
+   "where": "Around the boss",
+   "warning": "~1 second",
+   "answer": [
+    "Get away",
+    "Dodge roll"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/brambleghast-shard-burst.webm",
+   "poster": "clips/brambleghast-shard-burst.jpg"
+  },
+  {
+   "aka": [
+    "purple wisps",
+    "purple orbs",
+    "floating lights"
+   ],
+   "cues": [
+    "Glow or flash"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-12",
+   "epitaph": "",
+   "id": "brambleghast-wisp-swarm",
+   "boss": "the-brambleghast",
+   "name": "Wisp Swarm",
+   "tell": "A cluster of bright purple wisps floats out of it and drifts after you. They pop when they reach you.",
+   "shape": "Projectiles",
+   "where": "Chasing you",
+   "warning": "Several seconds",
+   "answer": [
+    "Get away",
+    "Dodge roll"
+   ],
+   "danger": "scratch",
+   "clip": "clips/brambleghast-wisp-swarm.webm",
+   "poster": "clips/brambleghast-wisp-swarm.jpg"
+  },
+  {
+   "aka": [
+    "red spikes",
+    "spike nova",
+    "red explosion"
+   ],
+   "cues": [
+    "Glow or flash",
+    "Boss animation"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-12",
+   "epitaph": "",
+   "id": "rust-king-rust-burst",
+   "boss": "the-rust-king",
+   "name": "Rust Burst",
+   "tell": "The red core in its chest flares brighter for a split second, then jagged red spikes burst out all around it.",
+   "shape": "Circle",
+   "where": "Around the boss",
+   "warning": "Under 1 second",
+   "answer": [
+    "Get away",
+    "Dodge roll"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/rust-king-rust-burst.webm",
+   "poster": "clips/rust-king-rust-burst.jpg"
+  },
+  {
+   "aka": [
+    "green swords",
+    "blade nova",
+    "ghost blades"
+   ],
+   "cues": [
+    "Boss animation",
+    "Glow or flash"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-12",
+   "epitaph": "Here lies an Exile who hugged the Praetor a little too long.",
+   "id": "draven-spectral-blade-fan",
+   "boss": "draven-the-eternal-praetor",
+   "name": "Spectral Blade Fan",
+   "tell": "Draven pulls back, then throws a wide fan of glowing green spectral blades outward. Point blank, almost all of them hit.",
+   "shape": "Projectiles",
+   "where": "Around the boss",
+   "warning": "~1 second",
+   "answer": [
+    "Get away",
+    "Dodge roll"
+   ],
+   "danger": "instant-burial",
+   "clip": "clips/draven-spectral-blade-fan.webm",
+   "poster": "clips/draven-spectral-blade-fan.jpg"
+  },
+  {
+   "aka": [
+    "green circle",
+    "blade cage",
+    "green ring"
+   ],
+   "cues": [
+    "Ground effect",
+    "Glow or flash"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-12",
+   "epitaph": "",
+   "id": "draven-spectral-ring",
+   "boss": "draven-the-eternal-praetor",
+   "name": "Spectral Ring",
+   "tell": "His spectral ghost raises its arms and a green circle is drawn on the ground around you. Then blades stab inward from the ring's edge.",
+   "shape": "Circle",
+   "where": "Under you",
+   "warning": "~1 second",
+   "answer": [
+    "Dodge roll",
+    "Move out"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/draven-spectral-ring.webm",
+   "poster": "clips/draven-spectral-ring.jpg"
+  },
+  {
+   "aka": [
+    "green scythe",
+    "green sweeps",
+    "spin"
+   ],
+   "cues": [
+    "Boss animation",
+    "Glow or flash"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-12",
+   "epitaph": "",
+   "id": "lachlann-spectral-scythes",
+   "boss": "lachlann-of-endless-lament",
+   "name": "Spectral Scythes",
+   "tell": "Lachlann swings again and again, and each swing sends out a curved green spectral scythe around him.",
+   "shape": "Arc or sweep",
+   "where": "Around the boss",
+   "warning": "Short, with repeated swings",
+   "answer": [
+    "Get away"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/lachlann-spectral-scythes.webm",
+   "poster": "clips/lachlann-spectral-scythes.jpg"
+  },
+  {
+   "aka": [
+    "red slash",
+    "red claw",
+    "dash"
+   ],
+   "cues": [
+    "Boss animation",
+    "Glow or flash"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-12",
+   "epitaph": "",
+   "id": "lachlann-crimson-lunge",
+   "boss": "lachlann-of-endless-lament",
+   "name": "Crimson Lunge",
+   "tell": "He crouches low, then tears across the ground toward you in a streak of red claws.",
+   "shape": "Line or beam",
+   "where": "Chasing you",
+   "warning": "Under 1 second",
+   "answer": [
+    "Dodge roll"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/lachlann-crimson-lunge.webm",
+   "poster": "clips/lachlann-crimson-lunge.jpg"
+  },
+  {
+   "aka": [
+    "green orb",
+    "green explosion",
+    "soul burst"
+   ],
+   "cues": [
+    "Glow or flash"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-12",
+   "epitaph": "Here lies an Exile who thought the green light was a waypoint.",
+   "id": "lachlann-soul-orb",
+   "boss": "lachlann-of-endless-lament",
+   "name": "Soul Orb",
+   "tell": "A glowing green orb flies at you and explodes in a bright green burst where it lands. It often follows a melee combo.",
+   "shape": "Circle",
+   "where": "Under you",
+   "warning": "~1 second",
+   "answer": [
+    "Dodge roll",
+    "Move out"
+   ],
+   "danger": "instant-burial",
+   "clip": "clips/lachlann-soul-orb.webm",
+   "poster": "clips/lachlann-soul-orb.jpg"
+  },
+  {
+   "aka": [
+    "blue rings",
+    "lightning circles",
+    "blue runes"
+   ],
+   "cues": [
+    "Ground effect",
+    "Glow or flash"
+   ],
+   "damage": "Lightning",
+   "status": "unconfirmed",
+   "added": "2026-12-12",
+   "epitaph": "Here lies an Exile who never read the fine print under the name.",
+   "id": "periodic-lightning-explosions",
+   "boss": "rare-monster-modifiers",
+   "name": "Periodic Lightning Explosions",
+   "tell": "A rare monster with this modifier leaves blue rings on the ground around it. Each ring charges for a couple of seconds, then detonates in lightning.",
+   "shape": "Circle",
+   "where": "Around the boss",
+   "warning": "~2.5 seconds",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/periodic-lightning-explosions.webm",
+   "poster": "clips/periodic-lightning-explosions.jpg"
+  },
+  {
+   "aka": [
+    "green puddle",
+    "acid pool",
+    "yellow ground"
+   ],
+   "cues": [
+    "Ground effect"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-12",
+   "epitaph": "",
+   "id": "devourer-acid-puddle",
+   "boss": "the-devourer",
+   "name": "Acid Puddle",
+   "tell": "After an Acid Spray, a yellow-green puddle of acid stays on the floor where the spray landed. Its edge is easy to miss in the dark.",
+   "shape": "Ground pool",
+   "where": "Random spots",
+   "warning": "It stays after the spray",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "scratch",
+   "clip": "clips/devourer-acid-puddle.webm",
+   "poster": "clips/devourer-acid-puddle.jpg"
+  },
+  {
+   "aka": [
+    "red shards",
+    "rust spikes",
+    "red streaks"
+   ],
+   "cues": [
+    "Boss animation",
+    "Glow or flash"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-12",
+   "epitaph": "",
+   "id": "rust-king-shard-scatter",
+   "boss": "the-rust-king",
+   "name": "Shard Scatter",
+   "tell": "It hops back, then jagged red rust shards shoot outward across the ground in every direction.",
+   "shape": "Projectiles",
+   "where": "Around the boss",
+   "warning": "~1 second",
+   "answer": [
+    "Dodge roll",
+    "Get away"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/rust-king-shard-scatter.webm",
+   "poster": "clips/rust-king-shard-scatter.jpg"
+  },
+  {
+   "aka": [
+    "arm swing",
+    "big swipe",
+    "cleave"
+   ],
+   "cues": [
+    "Boss animation"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-12",
+   "epitaph": "",
+   "id": "rust-king-rusted-sweep",
+   "boss": "the-rust-king",
+   "name": "Rusted Sweep",
+   "tell": "It winds up and swings its huge rusted arm in a wide sweep in front of it.",
+   "shape": "Arc or sweep",
+   "where": "Around the boss",
+   "warning": "Under 1 second",
+   "answer": [
+    "Get away",
+    "Dodge roll"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/rust-king-rusted-sweep.webm",
+   "poster": "clips/rust-king-rusted-sweep.jpg"
+  },
+  {
+   "aka": [
+    "green wave",
+    "ring wave",
+    "spear slam",
+    "green ring expands"
+   ],
+   "cues": [
+    "Boss animation",
+    "Glow or flash"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-12",
+   "epitaph": "Here lies an Exile who tried to outrun a ring.",
+   "id": "draven-spear-shockwave",
+   "boss": "draven-the-eternal-praetor",
+   "name": "Spear Shockwave",
+   "tell": "Draven drives his crimson spear straight down into the floor, and a huge green spectral ring rushes outward across the whole room.",
+   "shape": "Whole arena",
+   "where": "Around the boss",
+   "warning": "~1 second",
+   "answer": [
+    "Dodge roll"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/draven-spear-shockwave.webm",
+   "poster": "clips/draven-spear-shockwave.jpg"
+  },
+  {
+   "aka": [
+    "red dash",
+    "blood trail",
+    "charge"
+   ],
+   "cues": [
+    "Boss animation",
+    "Glow or flash"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-12",
+   "epitaph": "",
+   "id": "draven-crimson-dash",
+   "boss": "draven-the-eternal-praetor",
+   "name": "Crimson Dash",
+   "tell": "He lunges forward and leaves a streak of blood and red light along the floor behind him.",
+   "shape": "Line or beam",
+   "where": "Chasing you",
+   "warning": "Under 1 second",
+   "answer": [
+    "Dodge roll"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/draven-crimson-dash.webm",
+   "poster": "clips/draven-crimson-dash.jpg"
+  },
+  {
+   "aka": [
+    "flying swords",
+    "green blades everywhere",
+    "ghost swords"
+   ],
+   "cues": [
+    "Glow or flash"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-12",
+   "epitaph": "",
+   "id": "draven-blade-storm",
+   "boss": "draven-the-eternal-praetor",
+   "name": "Spectral Blade Storm",
+   "tell": "Glowing green spectral blades start streaking across the room from off-screen, one volley after another, while Draven keeps fighting you.",
+   "shape": "Projectiles",
+   "where": "Random spots",
+   "warning": "Each blade is visible on the way in",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "scratch",
+   "clip": "clips/draven-blade-storm.webm",
+   "poster": "clips/draven-blade-storm.jpg"
+  },
+  {
+   "aka": [
+    "jump",
+    "leap",
+    "pounce"
+   ],
+   "cues": [
+    "Boss animation"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-12",
+   "epitaph": "",
+   "id": "lachlann-leaping-strike",
+   "boss": "lachlann-of-endless-lament",
+   "name": "Leaping Strike",
+   "tell": "Lachlann crouches, then leaps high across the graveyard and comes down right on top of you.",
+   "shape": "Circle",
+   "where": "Chasing you",
+   "warning": "~1 second in the air",
+   "answer": [
+    "Dodge roll"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/lachlann-leaping-strike.webm",
+   "poster": "clips/lachlann-leaping-strike.jpg"
+  },
+  {
+   "aka": [
+    "flaming spear",
+    "fire streak",
+    "ember ring"
+   ],
+   "cues": [
+    "Ground effect",
+    "Glow or flash"
+   ],
+   "damage": "Fire",
+   "status": "unconfirmed",
+   "added": "2026-12-12",
+   "epitaph": "Here lies an Exile who stood inside the ring of embers.",
+   "id": "executioner-fire-lance",
+   "boss": "the-executioner",
+   "name": "Fire Lance",
+   "tell": "Rings of glowing embers appear on the ground around you. Then a flaming lance streaks in from the edge of the screen in a straight line and explodes where it lands.",
+   "shape": "Line or beam",
+   "where": "Chasing you",
+   "warning": "~1.5 seconds after the rings appear",
+   "answer": [
+    "Dodge roll",
+    "Move out"
+   ],
+   "danger": "instant-burial",
+   "clip": "clips/executioner-fire-lance.webm",
+   "poster": "clips/executioner-fire-lance.jpg"
+  },
+  {
+   "aka": [
+    "fire explosion",
+    "fire bomb",
+    "big fire burst",
+    "burning ground"
+   ],
+   "cues": [
+    "Glow or flash",
+    "Ground effect"
+   ],
+   "damage": "Fire",
+   "status": "unconfirmed",
+   "added": "2026-12-12",
+   "epitaph": "",
+   "id": "executioner-lance-eruption",
+   "boss": "the-executioner",
+   "name": "Lance Eruption",
+   "tell": "A glowing lance lands and sticks in the ground. About a second later it erupts in a huge burst of fire and leaves the area burning.",
+   "shape": "Circle",
+   "where": "Random spots",
+   "warning": "~1 second",
+   "answer": [
+    "Get away"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/executioner-lance-eruption.webm",
+   "poster": "clips/executioner-lance-eruption.jpg"
+  },
+  {
+   "aka": [
+    "dust cloud",
+    "comes out of the sand",
+    "burrow"
+   ],
+   "cues": [
+    "Ground effect",
+    "Boss animation"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-12",
+   "epitaph": "",
+   "id": "manassa-sand-emergence",
+   "boss": "manassa-the-serpent-queen",
+   "name": "Sand Emergence",
+   "tell": "A dust cloud rises from the sand, then she bursts out of it and slithers toward you.",
+   "shape": "Circle",
+   "where": "Around the boss",
+   "warning": "~1 second",
+   "answer": [
+    "Get away"
+   ],
+   "danger": "scratch",
+   "clip": "clips/manassa-sand-emergence.webm",
+   "poster": "clips/manassa-sand-emergence.jpg"
+  },
+  {
+   "aka": [
+    "jump in",
+    "pounce",
+    "leap"
+   ],
+   "cues": [
+    "Boss animation"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-12",
+   "epitaph": "",
+   "id": "karash-ambush-leap",
+   "boss": "karash-the-dune-dweller",
+   "name": "Ambush Leap",
+   "tell": "His shadow sweeps across the sand from off-screen, then he leaps in and lands right next to you, swinging his claws.",
+   "shape": "Circle",
+   "where": "Chasing you",
+   "warning": "~1 second (watch for the shadow)",
+   "answer": [
+    "Dodge roll"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/karash-ambush-leap.webm",
+   "poster": "clips/karash-ambush-leap.jpg"
+  },
+  {
+   "aka": [
+    "cracks",
+    "ground crack",
+    "circle of cracks"
+   ],
+   "cues": [
+    "Ground effect"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-12",
+   "epitaph": "",
+   "id": "karash-sand-fissure",
+   "boss": "karash-the-dune-dweller",
+   "name": "Sand Fissure",
+   "tell": "Cracks spread across the sand in a wide curving line around you as he circles underground.",
+   "shape": "Arc or sweep",
+   "where": "Around the boss",
+   "warning": "A couple of seconds",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "scratch",
+   "clip": "clips/karash-sand-fissure.webm",
+   "poster": "clips/karash-sand-fissure.jpg"
+  },
+  {
+   "aka": [
+    "green pools",
+    "poison ground",
+    "green puddles"
+   ],
+   "cues": [
+    "Ground effect"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-12",
+   "epitaph": "",
+   "id": "karash-venom-pools",
+   "boss": "karash-the-dune-dweller",
+   "name": "Venom Pools",
+   "tell": "Dark green pools of venom splash down around the arena, one after another, and stay on the ground.",
+   "shape": "Ground pool",
+   "where": "Random spots",
+   "warning": "They stay for a while",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "scratch",
+   "clip": "clips/karash-venom-pools.webm",
+   "poster": "clips/karash-venom-pools.jpg"
+  },
+  {
+   "aka": [],
+   "cues": [
+    "Glow or flash"
+   ],
+   "damage": "Fire",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "candlemass-candle-blast",
+   "boss": "candlemass-the-living-rite",
+   "name": "Candle Blast",
+   "tell": "Candle flames flare up and burst in a fiery explosion around him.",
+   "shape": "Circle",
+   "where": "Around the boss",
+   "warning": "~1 second",
+   "answer": [
+    "Get away"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/candlemass-candle-blast.webm",
+   "poster": "clips/candlemass-candle-blast.jpg"
+  },
+  {
+   "aka": [],
+   "cues": [
+    "Boss animation"
+   ],
+   "damage": "Fire",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "candlemass-flame-swipe",
+   "boss": "candlemass-the-living-rite",
+   "name": "Flame Swipe",
+   "tell": "He swings and a fiery arc sweeps out in front of him.",
+   "shape": "Arc or sweep",
+   "where": "Around the boss",
+   "warning": "Under 1 second",
+   "answer": [
+    "Dodge roll"
+   ],
+   "danger": "scratch",
+   "clip": "clips/candlemass-flame-swipe.webm",
+   "poster": "clips/candlemass-flame-swipe.jpg"
+  },
+  {
+   "aka": [
+    "fire line",
+    "burning path"
+   ],
+   "cues": [
+    "Ground effect"
+   ],
+   "damage": "Fire",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "candlemass-flame-trail",
+   "boss": "candlemass-the-living-rite",
+   "name": "Flame Trail",
+   "tell": "A line of fire races along the floor toward you and keeps burning.",
+   "shape": "Line or beam",
+   "where": "Chasing you",
+   "warning": "~1 second",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/candlemass-flame-trail.webm",
+   "poster": "clips/candlemass-flame-trail.jpg"
+  },
+  {
+   "aka": [
+    "bite",
+    "pounce"
+   ],
+   "cues": [
+    "Boss animation"
+   ],
+   "damage": "Physical",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "geonor-wolf-lunge",
+   "boss": "count-geonor",
+   "name": "Wolf Lunge",
+   "tell": "The giant crimson wolf leaps at you and bites, with a spray of blood.",
+   "shape": "Line or beam",
+   "where": "Chasing you",
+   "warning": "~1 second",
+   "answer": [
+    "Dodge roll"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/geonor-wolf-lunge.webm",
+   "poster": "clips/geonor-wolf-lunge.jpg"
+  },
+  {
+   "aka": [
+    "red ring",
+    "blood circle"
+   ],
+   "cues": [
+    "Ground effect",
+    "Glow or flash"
+   ],
+   "damage": "Physical",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "geonor-blood-eruption",
+   "boss": "count-geonor",
+   "name": "Blood Eruption",
+   "tell": "Red blood orbs hover and a red ring forms on the ground, then blood erupts inside it.",
+   "shape": "Circle",
+   "where": "Under you",
+   "warning": "~2 seconds",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "instant-burial",
+   "clip": "clips/geonor-blood-eruption.webm",
+   "poster": "clips/geonor-blood-eruption.jpg"
+  },
+  {
+   "aka": [
+    "teleport strike"
+   ],
+   "cues": [
+    "Boss animation"
+   ],
+   "damage": "Physical",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "geonor-mist-strike",
+   "boss": "count-geonor",
+   "name": "Mist Strike",
+   "tell": "He fades into the mist and bursts out next to you in a flash of red.",
+   "shape": "Circle",
+   "where": "Under you",
+   "warning": "Under 1 second",
+   "answer": [
+    "Dodge roll"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/geonor-mist-strike.webm",
+   "poster": "clips/geonor-mist-strike.jpg"
+  },
+  {
+   "aka": [],
+   "cues": [
+    "Boss animation"
+   ],
+   "damage": "Physical",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "geonor-mounted-impale",
+   "boss": "count-geonor",
+   "name": "Mounted Impale",
+   "tell": "Riding the crimson beast, he drives his spear straight into you.",
+   "shape": "Line or beam",
+   "where": "Chasing you",
+   "warning": "~1 second",
+   "answer": [
+    "Dodge roll"
+   ],
+   "danger": "instant-burial",
+   "clip": "clips/geonor-mounted-impale.webm",
+   "poster": "clips/geonor-mounted-impale.jpg"
+  },
+  {
+   "aka": [],
+   "cues": [
+    "Ground effect"
+   ],
+   "damage": "Physical",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "geonor-blood-spear",
+   "boss": "count-geonor",
+   "name": "Blood Spear",
+   "tell": "A tall red spike of blood shoots up from the ground, then splashes out.",
+   "shape": "Circle",
+   "where": "Under you",
+   "warning": "~1 second",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/geonor-blood-spear.webm",
+   "poster": "clips/geonor-blood-spear.jpg"
+  },
+  {
+   "aka": [
+    "charge",
+    "dash"
+   ],
+   "cues": [
+    "Boss animation"
+   ],
+   "damage": "Physical",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "geonor-beast-rider-charge",
+   "boss": "count-geonor",
+   "name": "Beast Rider Charge",
+   "tell": "He rides the crimson wolf straight through you and leaves a white mist trail behind.",
+   "shape": "Line or beam",
+   "where": "Chasing you",
+   "warning": "~1 second",
+   "answer": [
+    "Dodge roll"
+   ],
+   "danger": "instant-burial",
+   "clip": "clips/geonor-beast-rider-charge.webm",
+   "poster": "clips/geonor-beast-rider-charge.jpg"
+  },
+  {
+   "aka": [
+    "fog"
+   ],
+   "cues": [
+    "Ground effect"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "geonor-blood-mist",
+   "boss": "count-geonor",
+   "name": "Shrouding Fog",
+   "tell": "Thick white fog rolls over the whole arena and hides him while he moves around.",
+   "shape": "Whole arena",
+   "where": "Around the boss",
+   "warning": "Several seconds",
+   "answer": [
+    "Get close"
+   ],
+   "danger": "scratch",
+   "clip": "clips/geonor-blood-mist.webm",
+   "poster": "clips/geonor-blood-mist.jpg"
+  },
+  {
+   "aka": [],
+   "cues": [
+    "Boss animation"
+   ],
+   "damage": "Physical",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "geonor-claw-swipe",
+   "boss": "count-geonor",
+   "name": "Putrid Wolf Claw",
+   "tell": "As the Putrid Wolf, he rears up and rakes a wide claw swipe in front of him.",
+   "shape": "Arc or sweep",
+   "where": "Around the boss",
+   "warning": "Under 1 second",
+   "answer": [
+    "Dodge roll"
+   ],
+   "danger": "scratch",
+   "clip": "clips/geonor-claw-swipe.webm",
+   "poster": "clips/geonor-claw-swipe.jpg"
+  },
+  {
+   "aka": [
+    "white mist",
+    "breath"
+   ],
+   "cues": [
+    "Ground effect"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "geonor-putrid-mist-trail",
+   "boss": "count-geonor",
+   "name": "Putrid Mist Trail",
+   "tell": "The Putrid Wolf leaves a pale mist on the ground wherever he runs, and it stays.",
+   "shape": "Ground pool",
+   "where": "Chasing you",
+   "warning": "~1 second",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/geonor-putrid-mist-trail.webm",
+   "poster": "clips/geonor-putrid-mist-trail.jpg"
+  },
+  {
+   "aka": [],
+   "cues": [
+    "Ground effect",
+    "Glow or flash"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "geonor-mist-detonation",
+   "boss": "count-geonor",
+   "name": "Mist Detonation",
+   "tell": "The pale mist on the ground bursts all at once in a big blast around him.",
+   "shape": "Whole arena",
+   "where": "Around the boss",
+   "warning": "~1 second",
+   "answer": [
+    "Get away"
+   ],
+   "danger": "instant-burial",
+   "clip": "clips/geonor-mist-detonation.webm",
+   "poster": "clips/geonor-mist-detonation.jpg"
+  },
+  {
+   "aka": [],
+   "cues": [
+    "Ground effect"
+   ],
+   "damage": "Cold",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "moricar-ice-spires",
+   "boss": "moricar-the-fell-warden",
+   "name": "Ice Spires",
+   "tell": "Big jagged ice spires burst out of the ground and stay there as walls.",
+   "shape": "Circle",
+   "where": "Random spots",
+   "warning": "~1 second",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/moricar-ice-spires.webm",
+   "poster": "clips/moricar-ice-spires.jpg"
+  },
+  {
+   "aka": [],
+   "cues": [
+    "Boss animation"
+   ],
+   "damage": "Cold",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "moricar-frost-whirl",
+   "boss": "moricar-the-fell-warden",
+   "name": "Frost Whirl",
+   "tell": "He spins his weapons in a whirl of frost and shards, then blasts outward.",
+   "shape": "Circle",
+   "where": "Around the boss",
+   "warning": "~1 second",
+   "answer": [
+    "Get away"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/moricar-frost-whirl.webm",
+   "poster": "clips/moricar-frost-whirl.jpg"
+  },
+  {
+   "aka": [
+    "ice shatter"
+   ],
+   "cues": [
+    "Glow or flash",
+    "Boss animation"
+   ],
+   "damage": "Cold",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "moricar-ice-nova",
+   "boss": "moricar-the-fell-warden",
+   "name": "Ice Nova",
+   "tell": "He glows icy white, then a ring of ice bursts out and spires shoot up across the arena.",
+   "shape": "Whole arena",
+   "where": "Around the boss",
+   "warning": "~1 second",
+   "answer": [
+    "Get away"
+   ],
+   "danger": "instant-burial",
+   "clip": "clips/moricar-ice-nova.webm",
+   "poster": "clips/moricar-ice-nova.jpg"
+  },
+  {
+   "aka": [
+    "black powder",
+    "embers"
+   ],
+   "cues": [
+    "Ground effect"
+   ],
+   "damage": "Fire",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "rudja-powder-spill",
+   "boss": "rudja-the-dread-engineer",
+   "name": "Powder Spill",
+   "tell": "A dark pile of black powder spills on the floor, then lights up with embers and burns.",
+   "shape": "Ground pool",
+   "where": "Under you",
+   "warning": "~2 seconds",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/rudja-powder-spill.webm",
+   "poster": "clips/rudja-powder-spill.jpg"
+  },
+  {
+   "aka": [
+    "flamethrower"
+   ],
+   "cues": [
+    "Glow or flash"
+   ],
+   "damage": "Fire",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "rudja-flame-beam",
+   "boss": "rudja-the-dread-engineer",
+   "name": "Flame Beam",
+   "tell": "He fires a long fire beam in a straight line and sweeps it.",
+   "shape": "Line or beam",
+   "where": "Chasing you",
+   "warning": "~1 second",
+   "answer": [
+    "Dodge roll"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/rudja-flame-beam.webm",
+   "poster": "clips/rudja-flame-beam.jpg"
+  },
+  {
+   "aka": [],
+   "cues": [
+    "Glow or flash"
+   ],
+   "damage": "Fire",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "rudja-incendiary-blast",
+   "boss": "rudja-the-dread-engineer",
+   "name": "Incendiary Blast",
+   "tell": "A fire bomb explodes, then flaming streaks rake across the platform and leave embers.",
+   "shape": "Arc or sweep",
+   "where": "Random spots",
+   "warning": "~1 second",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/rudja-incendiary-blast.webm",
+   "poster": "clips/rudja-incendiary-blast.jpg"
+  },
+  {
+   "aka": [],
+   "cues": [
+    "Boss animation"
+   ],
+   "damage": "Fire",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "rudja-point-blank-blast",
+   "boss": "rudja-the-dread-engineer",
+   "name": "Point-Blank Blast",
+   "tell": "Up close, he sets off a burst of fire and shrapnel right on you.",
+   "shape": "Circle",
+   "where": "Around the boss",
+   "warning": "Under 1 second",
+   "answer": [
+    "Get away"
+   ],
+   "danger": "instant-burial",
+   "clip": "clips/rudja-point-blank-blast.webm",
+   "poster": "clips/rudja-point-blank-blast.jpg"
+  },
+  {
+   "aka": [
+    "poison gas",
+    "green cloud"
+   ],
+   "cues": [
+    "Ground effect"
+   ],
+   "damage": "Chaos",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "rudja-gas-cloud",
+   "boss": "rudja-the-dread-engineer",
+   "name": "Gas Cloud",
+   "tell": "A green cloud of gas spreads over part of the platform.",
+   "shape": "Ground pool",
+   "where": "Random spots",
+   "warning": "~2 seconds",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "scratch",
+   "clip": "clips/rudja-gas-cloud.webm",
+   "poster": "clips/rudja-gas-cloud.jpg"
+  },
+  {
+   "aka": [
+    "red bolts"
+   ],
+   "cues": [
+    "Boss animation"
+   ],
+   "damage": "Fire",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "zalmarath-ember-volley",
+   "boss": "zalmarath-the-colossus",
+   "name": "Ember Volley",
+   "tell": "He sweeps a hand and a fan of red embers flies out across the platform.",
+   "shape": "Projectiles",
+   "where": "Around the boss",
+   "warning": "~1 second",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/zalmarath-ember-volley.webm",
+   "poster": "clips/zalmarath-ember-volley.jpg"
+  },
+  {
+   "aka": [
+    "laser",
+    "eye beam"
+   ],
+   "cues": [
+    "Glow or flash"
+   ],
+   "damage": "Fire",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "zalmarath-crimson-beam",
+   "boss": "zalmarath-the-colossus",
+   "name": "Crimson Beam",
+   "tell": "His chest glows red, then red laser beams fire from it and sweep across the platform.",
+   "shape": "Line or beam",
+   "where": "Chasing you",
+   "warning": "~1 second",
+   "answer": [
+    "Dodge roll"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/zalmarath-crimson-beam.webm",
+   "poster": "clips/zalmarath-crimson-beam.jpg"
+  },
+  {
+   "aka": [],
+   "cues": [
+    "Boss animation"
+   ],
+   "damage": "Physical",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "zalmarath-hand-smash",
+   "boss": "zalmarath-the-colossus",
+   "name": "Hand Smash",
+   "tell": "He raises a huge hand and slams it onto the platform in a cloud of red dust, cracking the ground.",
+   "shape": "Circle",
+   "where": "Under you",
+   "warning": "~1 second",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/zalmarath-hand-smash.webm",
+   "poster": "clips/zalmarath-hand-smash.jpg"
+  },
+  {
+   "aka": [],
+   "cues": [
+    "Glow or flash"
+   ],
+   "damage": "Fire",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "zalmarath-core-blast",
+   "boss": "zalmarath-the-colossus",
+   "name": "Core Blast",
+   "tell": "His head and core glow bright red, then a huge red blast fires down across the platform.",
+   "shape": "Cone",
+   "where": "Around the boss",
+   "warning": "~2 seconds",
+   "answer": [
+    "Get away"
+   ],
+   "danger": "instant-burial",
+   "clip": "clips/zalmarath-core-blast.webm",
+   "poster": "clips/zalmarath-core-blast.jpg"
+  },
+  {
+   "aka": [
+    "gold circles",
+    "meteors"
+   ],
+   "cues": [
+    "Ground effect"
+   ],
+   "damage": "Fire",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "iktab-sun-glyph-meteors",
+   "boss": "iktab-and-ekbab",
+   "name": "Sun Glyph Meteors",
+   "tell": "Golden glyph circles appear all over the ground, then flaming meteors slam into each one.",
+   "shape": "Circle",
+   "where": "Random spots",
+   "warning": "~2 seconds",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "instant-burial",
+   "clip": "clips/iktab-sun-glyph-meteors.webm",
+   "poster": "clips/iktab-sun-glyph-meteors.jpg"
+  },
+  {
+   "aka": [
+    "green orb",
+    "teal orb"
+   ],
+   "cues": [
+    "Glow or flash"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "iktab-spirit-orb",
+   "boss": "iktab-and-ekbab",
+   "name": "Spirit Orb",
+   "tell": "A big teal spirit orb hangs in the air and shoots teal bolts in every direction.",
+   "shape": "Projectiles",
+   "where": "Random spots",
+   "warning": "~2 seconds",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/iktab-spirit-orb.webm",
+   "poster": "clips/iktab-spirit-orb.jpg"
+  },
+  {
+   "aka": [],
+   "cues": [
+    "Ground effect"
+   ],
+   "damage": "Lightning",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "iktab-spirit-glyphs",
+   "boss": "iktab-and-ekbab",
+   "name": "Spirit Glyphs",
+   "tell": "Small teal glyphs cover the ground, then teal lightning pillars strike down on them.",
+   "shape": "Circle",
+   "where": "Random spots",
+   "warning": "~1 second",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/iktab-spirit-glyphs.webm",
+   "poster": "clips/iktab-spirit-glyphs.jpg"
+  },
+  {
+   "aka": [],
+   "cues": [
+    "Boss animation"
+   ],
+   "damage": "Physical",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "ekbab-landing-shockwave",
+   "boss": "iktab-and-ekbab",
+   "name": "Steed Landing",
+   "tell": "Ekbab, the giant bone steed, lands and a golden shockwave ring sweeps out from him.",
+   "shape": "Circle",
+   "where": "Around the boss",
+   "warning": "Under 1 second",
+   "answer": [
+    "Get away"
+   ],
+   "danger": "scratch",
+   "clip": "clips/ekbab-landing-shockwave.webm",
+   "poster": "clips/ekbab-landing-shockwave.jpg"
+  },
+  {
+   "aka": [
+    "charge"
+   ],
+   "cues": [
+    "Boss animation",
+    "Glow or flash"
+   ],
+   "damage": "Physical",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "ekbab-gore-trample",
+   "boss": "iktab-and-ekbab",
+   "name": "Gore Trample",
+   "tell": "Ekbab glows red and charges, goring and trampling everything in his path.",
+   "shape": "Line or beam",
+   "where": "Chasing you",
+   "warning": "~1 second",
+   "answer": [
+    "Dodge roll"
+   ],
+   "danger": "instant-burial",
+   "clip": "clips/ekbab-gore-trample.webm",
+   "poster": "clips/ekbab-gore-trample.jpg"
+  },
+  {
+   "aka": [],
+   "cues": [
+    "Ground effect"
+   ],
+   "damage": "Fire",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "vornas-flame-wall",
+   "boss": "vornas-the-fell-flame",
+   "name": "Flame Wall",
+   "tell": "A wall of fire erupts along the gate and sweeps across the ledge.",
+   "shape": "Line or beam",
+   "where": "Random spots",
+   "warning": "~1 second",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/vornas-flame-wall.webm",
+   "poster": "clips/vornas-flame-wall.jpg"
+  },
+  {
+   "aka": [],
+   "cues": [
+    "Boss animation"
+   ],
+   "damage": "Fire",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "vornas-fire-sweep",
+   "boss": "vornas-the-fell-flame",
+   "name": "Fire Sweep",
+   "tell": "He swings a burning arm and a long stream of fire sweeps along the ground.",
+   "shape": "Arc or sweep",
+   "where": "Around the boss",
+   "warning": "~1 second",
+   "answer": [
+    "Dodge roll"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/vornas-fire-sweep.webm",
+   "poster": "clips/vornas-fire-sweep.jpg"
+  },
+  {
+   "aka": [
+    "lava eggs"
+   ],
+   "cues": [
+    "Ground effect"
+   ],
+   "damage": "Fire",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "vornas-magma-pods",
+   "boss": "vornas-the-fell-flame",
+   "name": "Magma Pods",
+   "tell": "Cracked, glowing lava pods land on the ground and later burst into fire.",
+   "shape": "Circle",
+   "where": "Random spots",
+   "warning": "~2 seconds",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/vornas-magma-pods.webm",
+   "poster": "clips/vornas-magma-pods.jpg"
+  },
+  {
+   "aka": [],
+   "cues": [
+    "Boss animation",
+    "Ground effect"
+   ],
+   "damage": "Fire",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "vornas-flame-eruption",
+   "boss": "vornas-the-fell-flame",
+   "name": "Flame Eruption",
+   "tell": "He slams down and rows of flame spikes burst out of the ground in a line.",
+   "shape": "Line or beam",
+   "where": "Chasing you",
+   "warning": "~1 second",
+   "answer": [
+    "Dodge roll"
+   ],
+   "danger": "instant-burial",
+   "clip": "clips/vornas-flame-eruption.webm",
+   "poster": "clips/vornas-flame-eruption.jpg"
+  },
+  {
+   "aka": [
+    "time bubble",
+    "dome"
+   ],
+   "cues": [
+    "Ground effect"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "temporal-bubble",
+   "boss": "rare-monster-modifiers",
+   "name": "Temporal Bubble",
+   "tell": "A rare monster puts up a big see-through bubble. Inside it, time slows down.",
+   "shape": "Circle",
+   "where": "Around the boss",
+   "warning": "Several seconds",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/temporal-bubble.webm",
+   "poster": "clips/temporal-bubble.jpg"
+  }
+ ]
 }
