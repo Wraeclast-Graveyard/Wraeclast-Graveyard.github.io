@@ -95,6 +95,18 @@
    "name": "Vornas, the Fell Flame",
    "where": "Act 2 · by the Fortified Gate (zone to confirm)",
    "arena": "A sandy ledge in front of a huge carved gate."
+  },
+  {
+   "id": "azarian-the-forsaken-son",
+   "name": "Azarian, the Forsaken Son",
+   "where": "Act 2 · Vestibule of the Rains (zone to confirm)",
+   "arena": "A wide tiled hall with braziers around the edge."
+  },
+  {
+   "id": "jamanra-the-abomination",
+   "name": "Jamanra, the Abomination",
+   "where": "Act 2 · The Dreadnought (Saddle of the Dreadnought)",
+   "arena": "A round platform on top of the Dreadnought. Halfway through, a sandstorm swallows the arena."
   }
  ],
  "attacks": [
@@ -1681,7 +1693,7 @@
    "id": "vornas-flame-eruption",
    "boss": "vornas-the-fell-flame",
    "name": "Flame Eruption",
-   "tell": "He slams down and rows of flame spikes burst out of the ground in a line.",
+   "tell": "He flings fire forward, then rows of flame spikes burst out of the ground in a long line.",
    "shape": "Line or beam",
    "where": "Chasing you",
    "warning": "~1 second",
@@ -1717,6 +1729,300 @@
    "danger": "grave-risk",
    "clip": "clips/temporal-bubble.webm",
    "poster": "clips/temporal-bubble.jpg"
+  },
+  {
+   "aka": [],
+   "cues": [
+    "Boss animation"
+   ],
+   "damage": "Fire",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "vornas-overhead-slam",
+   "boss": "vornas-the-fell-flame",
+   "name": "Overhead Slam",
+   "tell": "He rears up with burning fists and brings them down right on top of you.",
+   "shape": "Circle",
+   "where": "Under you",
+   "warning": "~1 second",
+   "answer": [
+    "Dodge roll"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/vornas-overhead-slam.webm",
+   "poster": "clips/vornas-overhead-slam.jpg"
+  },
+  {
+   "aka": [
+    "fire bursts"
+   ],
+   "cues": [
+    "Glow or flash"
+   ],
+   "damage": "Fire",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "vornas-ember-barrage",
+   "boss": "vornas-the-fell-flame",
+   "name": "Ember Barrage",
+   "tell": "Fire bursts pop one after another all around him, filling the space near him with explosions.",
+   "shape": "Circle",
+   "where": "Around the boss",
+   "warning": "~1 second",
+   "answer": [
+    "Get away"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/vornas-ember-barrage.webm",
+   "poster": "clips/vornas-ember-barrage.jpg"
+  },
+  {
+   "aka": [],
+   "cues": [
+    "Boss animation"
+   ],
+   "damage": "Fire",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "azarian-flame-swing",
+   "boss": "azarian-the-forsaken-son",
+   "name": "Flame Swing",
+   "tell": "He swings his weapon in a wide, burning arc in front of him.",
+   "shape": "Arc or sweep",
+   "where": "Around the boss",
+   "warning": "~1 second",
+   "answer": [
+    "Dodge roll"
+   ],
+   "danger": "scratch",
+   "clip": "clips/azarian-flame-swing.webm",
+   "poster": "clips/azarian-flame-swing.jpg"
+  },
+  {
+   "aka": [],
+   "cues": [
+    "Ground effect"
+   ],
+   "damage": "Fire",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "azarian-flame-spikes",
+   "boss": "azarian-the-forsaken-son",
+   "name": "Flame Spikes",
+   "tell": "Bright fire spikes burst out of the floor right next to him.",
+   "shape": "Circle",
+   "where": "Around the boss",
+   "warning": "~1 second",
+   "answer": [
+    "Get away"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/azarian-flame-spikes.webm",
+   "poster": "clips/azarian-flame-spikes.jpg"
+  },
+  {
+   "aka": [],
+   "cues": [
+    "Boss animation"
+   ],
+   "damage": "Fire",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "azarian-fiery-spin",
+   "boss": "azarian-the-forsaken-son",
+   "name": "Fiery Spin",
+   "tell": "He spins and a ring of orange fire sweeps all the way around him.",
+   "shape": "Circle",
+   "where": "Around the boss",
+   "warning": "Under 1 second",
+   "answer": [
+    "Get away"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/azarian-fiery-spin.webm",
+   "poster": "clips/azarian-fiery-spin.jpg"
+  },
+  {
+   "aka": [
+    "fire wall"
+   ],
+   "cues": [
+    "Ground effect"
+   ],
+   "damage": "Fire",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "azarian-burning-line",
+   "boss": "azarian-the-forsaken-son",
+   "name": "Burning Line",
+   "tell": "He drags fire across the floor and leaves a long wall of flames burning across the hall.",
+   "shape": "Line or beam",
+   "where": "Random spots",
+   "warning": "~1 second",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/azarian-burning-line.webm",
+   "poster": "clips/azarian-burning-line.jpg"
+  },
+  {
+   "aka": [
+    "javelins"
+   ],
+   "cues": [
+    "Ground effect",
+    "Glow or flash"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "jamanra-golden-spears",
+   "boss": "jamanra-the-abomination",
+   "name": "Golden Spears",
+   "tell": "Golden spears drop and stick in the floor around you, then blow up in a huge golden blast that scorches the ground.",
+   "shape": "Circle",
+   "where": "Under you",
+   "warning": "~1 second",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "instant-burial",
+   "clip": "clips/jamanra-golden-spears.webm",
+   "poster": "clips/jamanra-golden-spears.jpg"
+  },
+  {
+   "aka": [],
+   "cues": [
+    "Glow or flash"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "jamanra-sun-bursts",
+   "boss": "jamanra-the-abomination",
+   "name": "Sun Bursts",
+   "tell": "Golden bursts explode near him, then embers spread across the floor.",
+   "shape": "Circle",
+   "where": "Random spots",
+   "warning": "~1 second",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/jamanra-sun-bursts.webm",
+   "poster": "clips/jamanra-sun-bursts.jpg"
+  },
+  {
+   "aka": [
+    "golden lightning"
+   ],
+   "cues": [
+    "Glow or flash"
+   ],
+   "damage": "Lightning",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "jamanra-golden-tendrils",
+   "boss": "jamanra-the-abomination",
+   "name": "Golden Tendrils",
+   "tell": "Crackling golden energy snakes across the floor and arcs from his hand toward you.",
+   "shape": "Line or beam",
+   "where": "Chasing you",
+   "warning": "~1 second",
+   "answer": [
+    "Dodge roll"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/jamanra-golden-tendrils.webm",
+   "poster": "clips/jamanra-golden-tendrils.jpg"
+  },
+  {
+   "aka": [
+    "phase two",
+    "sand phase"
+   ],
+   "cues": [
+    "Screen shake",
+    "Ground effect"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "jamanra-sandstorm",
+   "boss": "jamanra-the-abomination",
+   "name": "Sandstorm",
+   "tell": "A huge sandstorm swirls over the whole arena and the fight carries on inside it.",
+   "shape": "Whole arena",
+   "where": "Around the boss",
+   "warning": "Several seconds",
+   "answer": [
+    "Get close"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/jamanra-sandstorm.webm",
+   "poster": "clips/jamanra-sandstorm.jpg"
+  },
+  {
+   "aka": [
+    "golden rain"
+   ],
+   "cues": [
+    "Glow or flash"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "jamanra-arrow-rain",
+   "boss": "jamanra-the-abomination",
+   "name": "Golden Arrow Rain",
+   "tell": "In the sandstorm, golden streaks rain down and burst into sparks all around you.",
+   "shape": "Projectiles",
+   "where": "Random spots",
+   "warning": "~1 second",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/jamanra-arrow-rain.webm",
+   "poster": "clips/jamanra-arrow-rain.jpg"
+  },
+  {
+   "aka": [
+    "fire orb",
+    "sun"
+   ],
+   "cues": [
+    "Glow or flash"
+   ],
+   "damage": "Fire",
+   "status": "unconfirmed",
+   "added": "2026-12-13",
+   "epitaph": "",
+   "id": "jamanra-burning-sun",
+   "boss": "jamanra-the-abomination",
+   "name": "Burning Sun",
+   "tell": "A blazing fire sun hangs over the arena and rakes fiery streaks across the ground.",
+   "shape": "Projectiles",
+   "where": "Chasing you",
+   "warning": "~2 seconds",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "instant-burial",
+   "clip": "clips/jamanra-burning-sun.webm",
+   "poster": "clips/jamanra-burning-sun.jpg"
   }
  ]
 }
