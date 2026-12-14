@@ -155,6 +155,30 @@
    "name": "The Great White One",
    "where": "Act 4 (zone to confirm)",
    "arena": "A sandy beach next to the jungle."
+  },
+  {
+   "id": "phanos-last-disciple-of-auria",
+   "name": "Phanos, Last Disciple of Auria",
+   "where": "Hall of Auria (act to confirm)",
+   "arena": "A dark round hall with a big carved circle on the floor."
+  },
+  {
+   "id": "nero-pontifex-of-utopia",
+   "name": "Nero, Pontifex of Utopia",
+   "where": "Zone to confirm",
+   "arena": "A huge round platform high up in a golden cathedral."
+  },
+  {
+   "id": "magnus-gavel-of-the-saviour",
+   "name": "Magnus, Gavel of the Saviour",
+   "where": "The Belltower (act to confirm)",
+   "arena": "A round stone platform at the top of a bell tower, with bells around the edge."
+  },
+  {
+   "id": "lumerius-the-saviour",
+   "name": "Lumerius, the Saviour",
+   "where": "The Saviour (act to confirm)",
+   "arena": "A round mosaic platform in front of a wall of carved skulls."
   }
  ],
  "attacks": [
@@ -2564,6 +2588,247 @@
    "danger": "grave-risk",
    "clip": "clips/great-white-sand-dive.webm",
    "poster": "clips/great-white-sand-dive.jpg"
+  },
+  {
+   "aka": [],
+   "cues": [
+    "Ground effect"
+   ],
+   "damage": "Fire",
+   "status": "unconfirmed",
+   "added": "2026-12-14",
+   "epitaph": "",
+   "id": "phanos-burning-ground",
+   "boss": "phanos-last-disciple-of-auria",
+   "name": "Burning Ground",
+   "tell": "Patches of fire burst up on the floor near him and keep burning.",
+   "shape": "Ground pool",
+   "where": "Random spots",
+   "warning": "~1 second",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/phanos-burning-ground.webm",
+   "poster": "clips/phanos-burning-ground.jpg"
+  },
+  {
+   "aka": [
+    "golden rays"
+   ],
+   "cues": [
+    "Glow or flash"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-14",
+   "epitaph": "",
+   "id": "nero-holy-burst",
+   "boss": "nero-pontifex-of-utopia",
+   "name": "Holy Burst",
+   "tell": "A bright golden star flashes above him, then golden beams fan out across the platform.",
+   "shape": "Cone",
+   "where": "Around the boss",
+   "warning": "~1 second",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/nero-holy-burst.webm",
+   "poster": "clips/nero-holy-burst.jpg"
+  },
+  {
+   "aka": [],
+   "cues": [
+    "Glow or flash"
+   ],
+   "damage": "Fire",
+   "status": "unconfirmed",
+   "added": "2026-12-14",
+   "epitaph": "",
+   "id": "nero-sky-lance",
+   "boss": "nero-pontifex-of-utopia",
+   "name": "Sky Lance",
+   "tell": "A red-hot lance of fire stabs down from above onto a spot on the platform.",
+   "shape": "Circle",
+   "where": "Under you",
+   "warning": "~1 second",
+   "answer": [
+    "Dodge roll"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/nero-sky-lance.webm",
+   "poster": "clips/nero-sky-lance.jpg"
+  },
+  {
+   "aka": [
+    "fire rain",
+    "fire lances"
+   ],
+   "cues": [
+    "Glow or flash"
+   ],
+   "damage": "Fire",
+   "status": "unconfirmed",
+   "added": "2026-12-14",
+   "epitaph": "",
+   "id": "nero-lance-barrage",
+   "boss": "nero-pontifex-of-utopia",
+   "name": "Lance Barrage",
+   "tell": "A red fire burst forms over the platform, then a wide fan of burning lances sweeps across it.",
+   "shape": "Line or beam",
+   "where": "Chasing you",
+   "warning": "~1 second",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "instant-burial",
+   "clip": "clips/nero-lance-barrage.webm",
+   "poster": "clips/nero-lance-barrage.jpg"
+  },
+  {
+   "aka": [],
+   "cues": [
+    "Boss animation"
+   ],
+   "damage": "Physical",
+   "status": "unconfirmed",
+   "added": "2026-12-14",
+   "epitaph": "",
+   "id": "magnus-gavel-slam",
+   "boss": "magnus-gavel-of-the-saviour",
+   "name": "Gavel Slam",
+   "tell": "He slams his giant gavel and a dust shockwave rolls out around him.",
+   "shape": "Circle",
+   "where": "Around the boss",
+   "warning": "~1 second",
+   "answer": [
+    "Get away"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/magnus-gavel-slam.webm",
+   "poster": "clips/magnus-gavel-slam.jpg"
+  },
+  {
+   "aka": [
+    "crystal burst"
+   ],
+   "cues": [
+    "Glow or flash"
+   ],
+   "damage": "Cold",
+   "status": "unconfirmed",
+   "added": "2026-12-14",
+   "epitaph": "",
+   "id": "magnus-gavel-shatter",
+   "boss": "magnus-gavel-of-the-saviour",
+   "name": "Gavel Shatter",
+   "tell": "A burst of light, then crystal shards explode out across the platform.",
+   "shape": "Circle",
+   "where": "Around the boss",
+   "warning": "~1 second",
+   "answer": [
+    "Get away"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/magnus-gavel-shatter.webm",
+   "poster": "clips/magnus-gavel-shatter.jpg"
+  },
+  {
+   "aka": [
+    "ice spikes"
+   ],
+   "cues": [
+    "Ground effect"
+   ],
+   "damage": "Cold",
+   "status": "unconfirmed",
+   "added": "2026-12-14",
+   "epitaph": "",
+   "id": "magnus-crystal-wave",
+   "boss": "magnus-gavel-of-the-saviour",
+   "name": "Crystal Wave",
+   "tell": "Rows of icy crystal spikes rip across the platform in a line toward you.",
+   "shape": "Line or beam",
+   "where": "Chasing you",
+   "warning": "~1 second",
+   "answer": [
+    "Dodge roll"
+   ],
+   "danger": "instant-burial",
+   "clip": "clips/magnus-crystal-wave.webm",
+   "poster": "clips/magnus-crystal-wave.jpg"
+  },
+  {
+   "aka": [],
+   "cues": [
+    "Boss animation"
+   ],
+   "damage": "Physical",
+   "status": "unconfirmed",
+   "added": "2026-12-14",
+   "epitaph": "",
+   "id": "lumerius-ground-shatter",
+   "boss": "lumerius-the-saviour",
+   "name": "Ground Shatter",
+   "tell": "He swings and the floor in front of him breaks into flying rubble.",
+   "shape": "Cone",
+   "where": "Around the boss",
+   "warning": "~1 second",
+   "answer": [
+    "Dodge roll"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/lumerius-ground-shatter.webm",
+   "poster": "clips/lumerius-ground-shatter.jpg"
+  },
+  {
+   "aka": [],
+   "cues": [
+    "Glow or flash",
+    "Boss animation"
+   ],
+   "damage": "Physical",
+   "status": "unconfirmed",
+   "added": "2026-12-14",
+   "epitaph": "",
+   "id": "lumerius-golden-strike",
+   "boss": "lumerius-the-saviour",
+   "name": "Golden Strike",
+   "tell": "His weapon glows gold, then he strikes and the spot explodes in golden dust.",
+   "shape": "Circle",
+   "where": "Under you",
+   "warning": "~1 second",
+   "answer": [
+    "Dodge roll"
+   ],
+   "danger": "instant-burial",
+   "clip": "clips/lumerius-golden-strike.webm",
+   "poster": "clips/lumerius-golden-strike.jpg"
+  },
+  {
+   "aka": [],
+   "cues": [
+    "Ground effect",
+    "Glow or flash"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-14",
+   "epitaph": "",
+   "id": "lumerius-light-ring",
+   "boss": "lumerius-the-saviour",
+   "name": "Light Ring",
+   "tell": "A huge ring of golden light spreads across the whole platform, then golden beams strike down inside it.",
+   "shape": "Whole arena",
+   "where": "Around the boss",
+   "warning": "~2 seconds",
+   "answer": [
+    "Get close"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/lumerius-light-ring.webm",
+   "poster": "clips/lumerius-light-ring.jpg"
   }
  ]
 }
