@@ -2813,22 +2813,150 @@
     "Glow or flash"
    ],
    "damage": "Unknown",
-   "status": "unconfirmed",
+   "status": "verified",
    "added": "2026-12-14",
    "epitaph": "",
    "id": "lumerius-light-ring",
    "boss": "lumerius-the-saviour",
    "name": "Light Ring",
-   "tell": "A huge ring of golden light spreads across the whole platform, then golden beams strike down inside it.",
+   "tell": "Concentric rings of golden light spread across the platform, then they explode inward toward the center. Stand in the center while they form, then roll out of the center just as they collapse.",
    "shape": "Whole arena",
    "where": "Around the boss",
    "warning": "~2 seconds",
    "answer": [
-    "Get close"
+    "Get close",
+    "Dodge roll"
    ],
    "danger": "grave-risk",
    "clip": "clips/lumerius-light-ring.webm",
    "poster": "clips/lumerius-light-ring.jpg"
+  },
+  {
+   "aka": [
+    "golden orb"
+   ],
+   "cues": [
+    "Glow or flash"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-14",
+   "epitaph": "",
+   "id": "lumerius-sun-orb",
+   "boss": "lumerius-the-saviour",
+   "name": "Sun Orb",
+   "tell": "A blazing golden orb appears in the arena and keeps firing golden bursts around it.",
+   "shape": "Circle",
+   "where": "Random spots",
+   "warning": "~2 seconds",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/lumerius-sun-orb.webm",
+   "poster": "clips/lumerius-sun-orb.jpg"
+  },
+  {
+   "aka": [],
+   "cues": [
+    "Glow or flash"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-14",
+   "epitaph": "",
+   "id": "lumerius-golden-pillars",
+   "boss": "lumerius-the-saviour",
+   "name": "Golden Pillars",
+   "tell": "Golden pillars of light slam down one after another, chasing you across the platform.",
+   "shape": "Circle",
+   "where": "Chasing you",
+   "warning": "~1 second",
+   "answer": [
+    "Dodge roll"
+   ],
+   "danger": "instant-burial",
+   "clip": "clips/lumerius-golden-pillars.webm",
+   "poster": "clips/lumerius-golden-pillars.jpg"
+  },
+  {
+   "aka": [
+    "golden flames",
+    "arch ring"
+   ],
+   "cues": [
+    "Ground effect",
+    "Glow or flash"
+   ],
+   "damage": "Fire",
+   "status": "unconfirmed",
+   "added": "2026-12-14",
+   "epitaph": "",
+   "id": "lumerius-solar-cataclysm",
+   "boss": "lumerius-the-saviour",
+   "name": "Solar Cataclysm",
+   "tell": "A ring of arches rises in the middle, then giant golden flames blast out of it in wide fans across the arena.",
+   "shape": "Cone",
+   "where": "Around the boss",
+   "warning": "~2 seconds",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "instant-burial",
+   "clip": "clips/lumerius-solar-cataclysm.webm",
+   "poster": "clips/lumerius-solar-cataclysm.jpg"
+  },
+  {
+   "aka": [
+    "glowing tiles"
+   ],
+   "cues": [
+    "Ground effect",
+    "Glow or flash"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-14",
+   "epitaph": "",
+   "id": "lumerius-floor-collapse",
+   "boss": "lumerius-the-saviour",
+   "name": "Floor Collapse",
+   "tell": "Glowing gold squares light up across the floor, then those tiles break apart and blast upward.",
+   "shape": "Ground pool",
+   "where": "Random spots",
+   "warning": "~2 seconds",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "instant-burial",
+   "clip": "clips/lumerius-floor-collapse.webm",
+   "poster": "clips/lumerius-floor-collapse.jpg"
+  },
+  {
+   "aka": [
+    "laser grid",
+    "beam phase"
+   ],
+   "cues": [
+    "Glow or flash"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-14",
+   "epitaph": "",
+   "id": "lumerius-light-lattice",
+   "boss": "lumerius-the-saviour",
+   "name": "Light Lattice",
+   "tell": "Golden beams shoot across the whole arena in crossing lines and keep shifting angle.",
+   "shape": "Line or beam",
+   "where": "Random spots",
+   "warning": "~1 second",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "instant-burial",
+   "clip": "clips/lumerius-light-lattice.webm",
+   "poster": "clips/lumerius-light-lattice.jpg"
   }
  ]
 }
