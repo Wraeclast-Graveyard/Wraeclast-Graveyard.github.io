@@ -179,6 +179,30 @@
    "name": "Lumerius, the Saviour",
    "where": "The Saviour (act to confirm)",
    "arena": "A round mosaic platform in front of a wall of carved skulls."
+  },
+  {
+   "id": "doryani-the-prodigium",
+   "name": "Doryani, the Prodigium",
+   "where": "Doryani's Dream",
+   "arena": "A dark stone platform ringed with spiked rails."
+  },
+  {
+   "id": "oriana-the-fractured",
+   "name": "Oriana, the Fractured",
+   "where": "Church of the Broken (Oriana's Dream)",
+   "arena": "A ruined church hall overgrown with dark roots."
+  },
+  {
+   "id": "aurelian-the-grand-adjudicator",
+   "name": "Aurelian, the Grand Adjudicator",
+   "where": "Campaign boss",
+   "arena": "A sandy ruined arena with a carved stone ring in the middle and tall pillars around it."
+  },
+  {
+   "id": "meltwax-mockery-of-faith",
+   "name": "Meltwax, Mockery of Faith",
+   "where": "Map boss (Waystone)",
+   "arena": "A crypt chamber lined with candles. Little room to run once adds pile in."
   }
  ],
  "attacks": [
@@ -2957,6 +2981,209 @@
    "danger": "instant-burial",
    "clip": "clips/lumerius-light-lattice.webm",
    "poster": "clips/lumerius-light-lattice.jpg"
+  },
+  {
+   "aka": [
+    "golden spears"
+   ],
+   "cues": [
+    "Glow or flash"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-14",
+   "epitaph": "",
+   "id": "lumerius-spear-rain",
+   "boss": "lumerius-the-saviour",
+   "name": "Spear Rain",
+   "tell": "Golden spears rain down from above and stab into the platform all around you.",
+   "shape": "Projectiles",
+   "where": "Random spots",
+   "warning": "~1 second",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/lumerius-spear-rain.webm",
+   "poster": "clips/lumerius-spear-rain.jpg"
+  },
+  {
+   "aka": [
+    "red web",
+    "laser web"
+   ],
+   "cues": [
+    "Glow or flash"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-14",
+   "epitaph": "",
+   "id": "prodigium-blood-lasers",
+   "boss": "doryani-the-prodigium",
+   "name": "Blood Lasers",
+   "tell": "Red lasers bounce between points across the platform, building a web of beams.",
+   "shape": "Line or beam",
+   "where": "Random spots",
+   "warning": "~1 second",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "instant-burial",
+   "clip": "clips/prodigium-blood-lasers.webm",
+   "poster": "clips/prodigium-blood-lasers.jpg"
+  },
+  {
+   "aka": [
+    "red crystals"
+   ],
+   "cues": [
+    "Ground effect"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-14",
+   "epitaph": "",
+   "id": "prodigium-blood-spire",
+   "boss": "doryani-the-prodigium",
+   "name": "Blood Spire",
+   "tell": "Red crystal pillars rise out of the floor, then burst in a splash of blood.",
+   "shape": "Circle",
+   "where": "Under you",
+   "warning": "~2 seconds",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/prodigium-blood-spire.webm",
+   "poster": "clips/prodigium-blood-spire.jpg"
+  },
+  {
+   "aka": [
+    "crystal burst ring"
+   ],
+   "cues": [
+    "Glow or flash",
+    "Boss animation"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-14",
+   "epitaph": "",
+   "id": "oriana-shatter-ring",
+   "boss": "oriana-the-fractured",
+   "name": "Shatter Ring",
+   "tell": "She bursts into crystal shards and a glowing ring spreads out from her.",
+   "shape": "Circle",
+   "where": "Around the boss",
+   "warning": "~1 second",
+   "answer": [
+    "Get away"
+   ],
+   "danger": "instant-burial",
+   "clip": "clips/oriana-shatter-ring.webm",
+   "poster": "clips/oriana-shatter-ring.jpg"
+  },
+  {
+   "aka": [],
+   "cues": [
+    "Ground effect"
+   ],
+   "damage": "Unknown",
+   "status": "unconfirmed",
+   "added": "2026-12-14",
+   "epitaph": "",
+   "id": "oriana-crystal-burst",
+   "boss": "oriana-the-fractured",
+   "name": "Crystal Burst",
+   "tell": "Crystals form near you and then explode.",
+   "shape": "Circle",
+   "where": "Under you",
+   "warning": "~1 second",
+   "answer": [
+    "Dodge roll"
+   ],
+   "danger": "instant-burial",
+   "clip": "clips/oriana-crystal-burst.webm",
+   "poster": "clips/oriana-crystal-burst.jpg"
+  },
+  {
+   "aka": [
+    "sand blast",
+    "fire ring"
+   ],
+   "cues": [
+    "Ground effect",
+    "Glow or flash"
+   ],
+   "damage": "Fire",
+   "status": "unconfirmed",
+   "added": "2026-12-14",
+   "epitaph": "",
+   "id": "aurelian-flame-ring-blast",
+   "boss": "aurelian-the-grand-adjudicator",
+   "name": "Flame Ring Blast",
+   "tell": "A ring of flames forms around him, then blasts outward in a huge wave of sand and fire.",
+   "shape": "Circle",
+   "where": "Around the boss",
+   "warning": "~2 seconds",
+   "answer": [
+    "Get away"
+   ],
+   "danger": "instant-burial",
+   "clip": "clips/aurelian-flame-ring-blast.webm",
+   "poster": "clips/aurelian-flame-ring-blast.jpg"
+  },
+  {
+   "aka": [
+    "falling pillars"
+   ],
+   "cues": [
+    "Boss animation",
+    "Rumble"
+   ],
+   "damage": "Physical",
+   "status": "unconfirmed",
+   "added": "2026-12-14",
+   "epitaph": "",
+   "id": "aurelian-pillar-crash",
+   "boss": "aurelian-the-grand-adjudicator",
+   "name": "Pillar Crash",
+   "tell": "Giant stone pillars topple into the arena and smash down across the ring.",
+   "shape": "Line or beam",
+   "where": "Random spots",
+   "warning": "~2 seconds",
+   "answer": [
+    "Move out"
+   ],
+   "danger": "grave-risk",
+   "clip": "clips/aurelian-pillar-crash.webm",
+   "poster": "clips/aurelian-pillar-crash.jpg"
+  },
+  {
+   "aka": [
+    "wax explosion"
+   ],
+   "cues": [
+    "Glow or flash"
+   ],
+   "damage": "Fire",
+   "status": "unconfirmed",
+   "added": "2026-12-14",
+   "epitaph": "",
+   "id": "meltwax-fire-eruption",
+   "boss": "meltwax-mockery-of-faith",
+   "name": "Fire Eruption",
+   "tell": "Fire bursts erupt all around him and spread across the room in a big explosion.",
+   "shape": "Whole arena",
+   "where": "Around the boss",
+   "warning": "~1 second",
+   "answer": [
+    "Get away"
+   ],
+   "danger": "instant-burial",
+   "clip": "clips/meltwax-fire-eruption.webm",
+   "poster": "clips/meltwax-fire-eruption.jpg"
   }
  ]
 }
